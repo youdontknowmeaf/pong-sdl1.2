@@ -1,7 +1,56 @@
 #include <stdio.h>
 #include <SDL.h>
 #include "config.h"
+#include <libpad.h>
 
+static char padBuf0[256] __attribute__((aligned(64)));
+unsigned short ps2ButtonsDown = 0;
+unsigned short ps2ButtonsUp = 0;
+unsigned short ps2ButtonsHeld = 0;
+
+static unsigned short downKey, upKey;
+static unsigned short lastBtns = 0;
+
+void ps2input_initialize()
+{
+	padInit(0);
+	padPortOpen(0, 0, padBuf0);
+
+	upKey = PAD_UP | PAD_TRIANGLE;
+	downKey = PAD_DOWN | PAD_CROSS;
+}
+
+void scan_pads()
+{
+	struct padButtonStatus pad;
+	int state = padGetState(0, 0);
+	if(state != PAD_STATE_STABLE || padRead(0, 0, &pad) == 0) return;
+	pad.btns ^= 0xffff;
+
+	ps2ButtonsDown = pad.btns &~ lastBtns;
+	ps2ButtonsUp = lastBtns &~ pad.btns;
+	ps2ButtonsHeld = pad.btns;
+
+	lastBtns = pad.btns;
+}
+
+void input_clear()
+{
+	ps2ButtonsDown = 0;
+	ps2ButtonsUp = 0;
+	ps2ButtonsHeld = 0;
+	lastBtns = 0;
+}
+
+bool GoUp()
+{
+	return (ps2ButtonsHeld & PAD_UP);
+}
+
+bool GoDown()
+{
+	return (ps2ButtonsHeld & PAD_DOWN);
+}
 
 int CheckCollisionRect(int x1, int y1, int w1, int h1, int x2, int y2, int w2, int h2) {
 	if (x1 + w1 <= x2 || x1 >= x2 + w2 || y1 + h1 <= y2 || y1 >= y2 + h2) {
@@ -65,10 +114,6 @@ int main(int argc, char *argv[]) {
 	
 	SDL_Surface *Screen = NULL;
 	Screen = SDL_SetVideoMode(WinX, WinY, COLORMODE, SDL_HWSURFACE | SDL_DOUBLEBUF);
-	SDL_JoystickEventState(SDL_ENABLE);
-	if(SDL_NumJoysticks() > 0) {
-		SDL_JoystickOpen(0);
-	}
 	if(!Screen) {
 		printf("Window could not be created. SDL_Error @ stage 2\n");
 		return 1;
@@ -76,6 +121,8 @@ int main(int argc, char *argv[]) {
 
 	SDL_WM_SetCaption("SDL Pong", NULL);
 	
+	ps2input_initialize();
+
 	while(Quit != 1) {
 	
 		/*Event handling*/
@@ -85,13 +132,13 @@ int main(int argc, char *argv[]) {
 			}
 
 			/* SDL native input */
-		if(Event.type == SDL_JOYAXISMOTION) {
-			if(Event.jaxis.axis == 1) {
-				if(Event.jaxis.value < -16384) PaddleLY -= 20;
-				if(Event.jhat.value > 16384) PaddleLY += 20;
-				}
-			}
 		}
+		
+		scan_pads();
+
+		if(GoUp()) PaddleLY -= 20;
+		if(GoDown()) PaddleLY += 20;
+
 			/* Other input */
 
 

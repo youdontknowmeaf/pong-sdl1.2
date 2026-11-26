@@ -7,3 +7,7 @@ amiga_pong
 *.cdi
 *.elf
 .TOKEN
+Debug
+*.tar
+*.tar*
+*.zip

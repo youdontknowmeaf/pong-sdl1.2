@@ -12,13 +12,13 @@
 		int PaddleLX = 5;	/* Base X position */
 		int PaddleLY = WinY/2;	/* Base Y position */
         	int PaddleLW = 10;	/* Base width */
-		int PaddleLH = 40;	/* Base height */
+		int PaddleLH = 70;	/* Base height */
 
 	/* Opponent */
         	int PaddleRX = WinX-15;	/* Base X position */
 		int PaddleRY = WinY/2;	/* Base Y position */
         	int PaddleRW = 10;	/* Width */
-		int PaddleRH = 40;	/* Height */
+		int PaddleRH = 60;	/* Height */ // a bit smaller for ease.
 
 	/* Ball */
         	int BallX = WinX/2;	/* Base Y position */

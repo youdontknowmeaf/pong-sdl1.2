@@ -4,11 +4,7 @@
 	/* Window */
 		#define WinX 640
 		#define WinY 480
-		#ifdef amiga
-			#define COLORMODE 8
-		#else
-			#define COLORMODE 32
-		#endif
+		#define COLORMODE 16
 	/* This thing under here is usually fine but they aren't constants so it makes a problem on some compilers.*/
 	/* const int WinX = 500; const int WinY = 300; */
         
@@ -16,13 +12,13 @@
 		int PaddleLX = 5;	/* Base X position */
 		int PaddleLY = WinY/2;	/* Base Y position */
         	int PaddleLW = 10;	/* Base width */
-		int PaddleLH = 40;	/* Base height */
+		int PaddleLH = 70;	/* Base height */
 
 	/* Opponent */
         	int PaddleRX = WinX-15;	/* Base X position */
 		int PaddleRY = WinY/2;	/* Base Y position */
         	int PaddleRW = 10;	/* Width */
-		int PaddleRH = 40;	/* Height */
+		int PaddleRH = 70;	/* Height */
 
 	/* Ball */
         	int BallX = WinX/2;	/* Base Y position */

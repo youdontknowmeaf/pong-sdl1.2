@@ -1,0 +1,68 @@
+﻿Build started 10/16/2026 5:51:14 PM.
+     1>Project "C:\Users\Olivier\Desktop\libSDLx360-main\libSDLx360\libSDLx360.vcxproj" on node 2 (build target(s)).
+     1>InitializeBuildStatus:
+         Touching "Debug\libSDLx360.unsuccessfulbuild".
+       ClCompile:
+         All outputs are up-to-date.
+         C:\Program Files (x86)\Microsoft Xbox 360 SDK\bin\win32\CL.exe /c /ISDL /ISDL\include /ISDL\src\video /ISDL\src\audio /ISDL\src\cdrom /ISDL\src\endian /ISDL\src\events /ISDL\src\file /ISDL\src\joystick /ISDL\src\thread /ISDL\src\timer /ISDL\src\thread\xbox /Zi /nologo /W3 /WX- /Od /Os /D _DEBUG /D _XBOX /D _LIB /D ENABLE_DIRECTX /D __powerpc__ /GF- /Gm /MTd /GS- /Gy- /fp:fast /fp:except- /Zc:wchar_t /Zc:forScope /GR- /openmp- /Fo"Debug\\" /Fd"Debug\vc100.pdb" /TC SDL\src\audio\xbox\SDL_xboxaudio.c /callcap /FI"C:\Program Files (x86)\Microsoft Xbox 360 SDK\\include\xbox\xbox_intellisense_platform.h"
+         SDL_xboxaudio.c
+     1>SDL\src\audio\xbox\SDL_xboxaudio.c(217): warning C4018: '<' : signed/unsigned mismatch
+       Lib:
+         C:\Program Files (x86)\Microsoft Xbox 360 SDK\bin\win32\Lib.exe /OUT:"C:\Users\Olivier\Desktop\libSDLx360-main\libSDLx360\Debug\libSDLx360.lib" /NOLOGO Debug\stdafx.obj
+         Debug\SDL_syscdrom.obj
+         Debug\SDL_syscond.obj
+         Debug\SDL_sysjoystick.obj
+         Debug\SDL_sysmutex.obj
+         Debug\SDL_syssem.obj
+         Debug\SDL_systhread.obj
+         Debug\SDL_systimer.obj
+         Debug\SDL_xboxaudio.obj
+         Debug\SDL_xboxevents.obj
+         Debug\SDL_xboxmouse.obj
+         Debug\SDL_xboxvideo.obj
+         Debug\SDL.obj
+         Debug\SDL_active.obj
+         Debug\SDL_audio.obj
+         Debug\SDL_audiocvt.obj
+         Debug\SDL_audiomem.obj
+         Debug\SDL_blit.obj
+         Debug\SDL_blit_0.obj
+         Debug\SDL_blit_1.obj
+         Debug\SDL_blit_A.obj
+         Debug\SDL_blit_N.obj
+         Debug\SDL_bmp.obj
+         Debug\SDL_cdrom.obj
+         Debug\SDL_cpuinfo.obj
+         Debug\SDL_cursor.obj
+         Debug\SDL_endian.obj
+         Debug\SDL_error.obj
+         Debug\SDL_events.obj
+         Debug\SDL_expose.obj
+         Debug\SDL_fatal.obj
+         Debug\SDL_gamma.obj
+         Debug\SDL_joystick.obj
+         Debug\SDL_keyboard.obj
+         Debug\SDL_mixer.obj
+         Debug\SDL_mouse.obj
+         Debug\SDL_pixels.obj
+         Debug\SDL_quit.obj
+         Debug\SDL_resize.obj
+         Debug\SDL_RLEaccel.obj
+         Debug\SDL_rwops.obj
+         Debug\SDL_stretch.obj
+         Debug\SDL_surface.obj
+         Debug\SDL_thread.obj
+         Debug\SDL_timer.obj
+         Debug\SDL_video.obj
+         Debug\SDL_wave.obj
+         Debug\SDL_yuv.obj
+         Debug\SDL_yuv_sw.obj
+         libSDLx360.vcxproj -> C:\Users\Olivier\Desktop\libSDLx360-main\libSDLx360\Debug\libSDLx360.lib
+       FinalizeBuildStatus:
+         Deleting file "Debug\libSDLx360.unsuccessfulbuild".
+         Touching "Debug\libSDLx360.lastbuildstate".
+     1>Done Building Project "C:\Users\Olivier\Desktop\libSDLx360-main\libSDLx360\libSDLx360.vcxproj" (build target(s)).
+
+Build succeeded.
+
+Time Elapsed 00:00:00.56
