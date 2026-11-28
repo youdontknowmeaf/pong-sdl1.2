@@ -1,0 +1,13 @@
+How to compile some version:
+
+Each folder will be named after the version.
+Eg. if you want to compile to WiiU from source, it's folder will be called "WiiU".
+Each folder comes with it's own 'Readme.txt' with instructions.
+Downloading a SDK is almost always needed.
+
+Before compiling or trying any version it's recommended to check out 'Compatibility.txt'.
+Here you can see if the port has any issues and if it's tested.
+
+Additional info:
+# Download directly to your WiiU
+https://hb-app.store/wiiu/PongU

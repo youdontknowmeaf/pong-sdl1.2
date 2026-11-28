@@ -11,3 +11,5 @@ Debug
 *.tar
 *.tar*
 *.zip
+.idea
+pspdev
