@@ -1,0 +1,4 @@
+/home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/pong_u.dir
+/home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/pong_u_wuhb.dir
+/home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/edit_cache.dir
+/home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/rebuild_cache.dir

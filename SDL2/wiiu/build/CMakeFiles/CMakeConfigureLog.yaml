@@ -1,0 +1,3605 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    searched_directories:
+      - "/home/fuckingfuck81/.local/bin/uname"
+      - "/usr/local/sbin/uname"
+      - "/usr/local/bin/uname"
+      - "/usr/sbin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/devkitpro/cmake/dkp-toolchain-common.cmake:53 (find_program)"
+      - "/opt/devkitpro/cmake/devkitPPC.cmake:6 (__dkp_toolchain)"
+      - "/opt/devkitpro/cmake/WiiU.cmake:8 (include)"
+      - "/opt/devkitpro/wut/share/wut.toolchain.cmake:8 (include)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:146 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_ASM_COMPILER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-gcc"
+    candidate_directories:
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    found: "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/devkitpro/cmake/dkp-toolchain-common.cmake:54 (find_program)"
+      - "/opt/devkitpro/cmake/devkitPPC.cmake:6 (__dkp_toolchain)"
+      - "/opt/devkitpro/cmake/WiiU.cmake:8 (include)"
+      - "/opt/devkitpro/wut/share/wut.toolchain.cmake:8 (include)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:146 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-gcc"
+    candidate_directories:
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    found: "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/devkitpro/cmake/dkp-toolchain-common.cmake:55 (find_program)"
+      - "/opt/devkitpro/cmake/devkitPPC.cmake:6 (__dkp_toolchain)"
+      - "/opt/devkitpro/cmake/WiiU.cmake:8 (include)"
+      - "/opt/devkitpro/wut/share/wut.toolchain.cmake:8 (include)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:146 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-g++"
+    candidate_directories:
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    found: "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-g++"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/devkitpro/cmake/dkp-toolchain-common.cmake:56 (find_program)"
+      - "/opt/devkitpro/cmake/devkitPPC.cmake:6 (__dkp_toolchain)"
+      - "/opt/devkitpro/cmake/WiiU.cmake:8 (include)"
+      - "/opt/devkitpro/wut/share/wut.toolchain.cmake:8 (include)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:146 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-ld"
+    candidate_directories:
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    found: "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-ld"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/devkitpro/cmake/dkp-toolchain-common.cmake:57 (find_program)"
+      - "/opt/devkitpro/cmake/devkitPPC.cmake:6 (__dkp_toolchain)"
+      - "/opt/devkitpro/cmake/WiiU.cmake:8 (include)"
+      - "/opt/devkitpro/wut/share/wut.toolchain.cmake:8 (include)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:146 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-gcc-ar"
+    candidate_directories:
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    found: "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ar"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/devkitpro/cmake/dkp-toolchain-common.cmake:58 (find_program)"
+      - "/opt/devkitpro/cmake/devkitPPC.cmake:6 (__dkp_toolchain)"
+      - "/opt/devkitpro/cmake/WiiU.cmake:8 (include)"
+      - "/opt/devkitpro/wut/share/wut.toolchain.cmake:8 (include)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:146 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-gcc-ranlib"
+    candidate_directories:
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    found: "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/devkitpro/cmake/dkp-toolchain-common.cmake:59 (find_program)"
+      - "/opt/devkitpro/cmake/devkitPPC.cmake:6 (__dkp_toolchain)"
+      - "/opt/devkitpro/cmake/WiiU.cmake:8 (include)"
+      - "/opt/devkitpro/wut/share/wut.toolchain.cmake:8 (include)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:146 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-strip"
+    candidate_directories:
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    found: "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-strip"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/devkitpro/cmake/dkp-toolchain-common.cmake:60 (find_program)"
+      - "/opt/devkitpro/cmake/devkitPPC.cmake:6 (__dkp_toolchain)"
+      - "/opt/devkitpro/cmake/WiiU.cmake:8 (include)"
+      - "/opt/devkitpro/wut/share/wut.toolchain.cmake:8 (include)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:146 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "DKP_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-objcopy"
+    candidate_directories:
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    found: "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-objcopy"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/devkitpro/cmake/dkp-toolchain-common.cmake:61 (find_program)"
+      - "/opt/devkitpro/cmake/devkitPPC.cmake:6 (__dkp_toolchain)"
+      - "/opt/devkitpro/cmake/WiiU.cmake:8 (include)"
+      - "/opt/devkitpro/wut/share/wut.toolchain.cmake:8 (include)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:146 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "DKP_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-nm"
+    candidate_directories:
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    found: "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-nm"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/devkitpro/cmake/dkp-toolchain-common.cmake:64 (find_program)"
+      - "/opt/devkitpro/cmake/devkitPPC.cmake:6 (__dkp_toolchain)"
+      - "/opt/devkitpro/cmake/WiiU.cmake:8 (include)"
+      - "/opt/devkitpro/wut/share/wut.toolchain.cmake:8 (include)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:146 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "DKP_BIN2S"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "bin2s"
+    candidate_directories:
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    found: "/opt/devkitpro/tools/bin/bin2s"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/devkitpro/cmake/WiiU.cmake:19 (find_program)"
+      - "/opt/devkitpro/wut/share/wut.toolchain.cmake:8 (include)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:146 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "PKG_CONFIG_EXECUTABLE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-pkg-config"
+    candidate_directories:
+      - "/opt/devkitpro/portlibs/wiiu/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/"
+      - "/opt/devkitpro/portlibs/wiiu/"
+      - "/opt/devkitpro/portlibs/ppc/bin/"
+      - "/opt/devkitpro/portlibs/ppc/sbin/"
+      - "/opt/devkitpro/portlibs/ppc/"
+      - "/opt/devkitpro/wut/bin/"
+      - "/opt/devkitpro/wut/sbin/"
+      - "/opt/devkitpro/wut/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    found: "/opt/devkitpro/portlibs/wiiu/bin/powerpc-eabi-pkg-config"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/portlibs/wiiu"
+        - "/opt/devkitpro/portlibs/ppc"
+        - "/opt/devkitpro/wut"
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/devkitpro/cmake/WiiU.cmake:24 (find_program)"
+      - "/opt/devkitpro/wut/share/wut.toolchain.cmake:8 (include)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:146 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "WUT_ELF2RPL_EXE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "elf2rpl"
+    candidate_directories:
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/"
+      - "/opt/devkitpro/portlibs/wiiu/"
+      - "/opt/devkitpro/portlibs/ppc/bin/"
+      - "/opt/devkitpro/portlibs/ppc/sbin/"
+      - "/opt/devkitpro/portlibs/ppc/"
+      - "/opt/devkitpro/wut/bin/"
+      - "/opt/devkitpro/wut/sbin/"
+      - "/opt/devkitpro/wut/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    found: "/opt/devkitpro/tools/bin/elf2rpl"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/portlibs/wiiu"
+        - "/opt/devkitpro/portlibs/ppc"
+        - "/opt/devkitpro/wut"
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/devkitpro/cmake/WiiU.cmake:25 (find_program)"
+      - "/opt/devkitpro/wut/share/wut.toolchain.cmake:8 (include)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:146 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "WUT_WUHBTOOL_EXE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "wuhbtool"
+    candidate_directories:
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/"
+      - "/opt/devkitpro/portlibs/wiiu/"
+      - "/opt/devkitpro/portlibs/ppc/bin/"
+      - "/opt/devkitpro/portlibs/ppc/sbin/"
+      - "/opt/devkitpro/portlibs/ppc/"
+      - "/opt/devkitpro/wut/bin/"
+      - "/opt/devkitpro/wut/sbin/"
+      - "/opt/devkitpro/wut/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    found: "/opt/devkitpro/tools/bin/wuhbtool"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/portlibs/wiiu"
+        - "/opt/devkitpro/portlibs/ppc"
+        - "/opt/devkitpro/wut"
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/devkitpro/cmake/WiiU.cmake:26 (find_program)"
+      - "/opt/devkitpro/wut/share/wut.toolchain.cmake:8 (include)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:146 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "WUT_RPLEXPORTGEN_EXE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rplexportgen"
+    candidate_directories:
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/"
+      - "/opt/devkitpro/portlibs/wiiu/"
+      - "/opt/devkitpro/portlibs/ppc/bin/"
+      - "/opt/devkitpro/portlibs/ppc/sbin/"
+      - "/opt/devkitpro/portlibs/ppc/"
+      - "/opt/devkitpro/wut/bin/"
+      - "/opt/devkitpro/wut/sbin/"
+      - "/opt/devkitpro/wut/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    found: "/opt/devkitpro/tools/bin/rplexportgen"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/portlibs/wiiu"
+        - "/opt/devkitpro/portlibs/ppc"
+        - "/opt/devkitpro/wut"
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/devkitpro/cmake/WiiU.cmake:27 (find_program)"
+      - "/opt/devkitpro/wut/share/wut.toolchain.cmake:8 (include)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:146 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "WUT_RPLIMPORTGEN_EXE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rplimportgen"
+    candidate_directories:
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/"
+      - "/opt/devkitpro/portlibs/wiiu/"
+      - "/opt/devkitpro/portlibs/ppc/bin/"
+      - "/opt/devkitpro/portlibs/ppc/sbin/"
+      - "/opt/devkitpro/portlibs/ppc/"
+      - "/opt/devkitpro/wut/bin/"
+      - "/opt/devkitpro/wut/sbin/"
+      - "/opt/devkitpro/wut/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    found: "/opt/devkitpro/tools/bin/rplimportgen"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/portlibs/wiiu"
+        - "/opt/devkitpro/portlibs/ppc"
+        - "/opt/devkitpro/wut"
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:207 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The target system is: CafeOS - 1 - ppc
+      The host system is: Linux - 7.0.0-43-generic - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeUnixFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gmake"
+      - "make"
+      - "smake"
+    candidate_directories:
+      - "/opt/devkitpro/portlibs/wiiu/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/"
+      - "/opt/devkitpro/portlibs/wiiu/"
+      - "/opt/devkitpro/portlibs/ppc/bin/"
+      - "/opt/devkitpro/portlibs/ppc/sbin/"
+      - "/opt/devkitpro/portlibs/ppc/"
+      - "/opt/devkitpro/wut/bin/"
+      - "/opt/devkitpro/wut/sbin/"
+      - "/opt/devkitpro/wut/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    searched_directories:
+      - "/opt/devkitpro/portlibs/wiiu/bin/gmake"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/gmake"
+      - "/opt/devkitpro/portlibs/wiiu/gmake"
+      - "/opt/devkitpro/portlibs/ppc/bin/gmake"
+      - "/opt/devkitpro/portlibs/ppc/sbin/gmake"
+      - "/opt/devkitpro/portlibs/ppc/gmake"
+      - "/opt/devkitpro/wut/bin/gmake"
+      - "/opt/devkitpro/wut/sbin/gmake"
+      - "/opt/devkitpro/wut/gmake"
+      - "/opt/devkitpro/devkitPPC/bin/gmake"
+      - "/opt/devkitpro/devkitPPC/sbin/gmake"
+      - "/opt/devkitpro/devkitPPC/gmake"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/gmake"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/gmake"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/gmake"
+      - "/opt/devkitpro/tools/bin/gmake"
+      - "/opt/devkitpro/tools/sbin/gmake"
+      - "/opt/devkitpro/tools/gmake"
+      - "/home/fuckingfuck81/.local/bin/gmake"
+      - "/usr/local/sbin/gmake"
+      - "/usr/local/bin/gmake"
+      - "/usr/sbin/gmake"
+    found: "/usr/bin/gmake"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/portlibs/wiiu"
+        - "/opt/devkitpro/portlibs/ppc"
+        - "/opt/devkitpro/wut"
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/usr/share/cmake-4.2/Modules/"
+      - "/opt/devkitpro/cmake/"
+    found: "/usr/share/cmake-4.2/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/portlibs/wiiu"
+        - "/opt/devkitpro/portlibs/ppc"
+        - "/opt/devkitpro/wut"
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      /opt/devkitpro/devkitPPC/powerpc-eabi/bin/ld: warning: cannot find entry symbol _start; defaulting to 018000b8
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/4.2.3/CompilerIdC/a.out
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-nm"
+      - "nm"
+    candidate_directories:
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/"
+      - "/opt/devkitpro/portlibs/wiiu/"
+      - "/opt/devkitpro/portlibs/ppc/bin/"
+      - "/opt/devkitpro/portlibs/ppc/sbin/"
+      - "/opt/devkitpro/portlibs/ppc/"
+      - "/opt/devkitpro/wut/bin/"
+      - "/opt/devkitpro/wut/sbin/"
+      - "/opt/devkitpro/wut/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    found: "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-nm"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/portlibs/wiiu"
+        - "/opt/devkitpro/portlibs/ppc"
+        - "/opt/devkitpro/wut"
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-objdump"
+      - "objdump"
+    candidate_directories:
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/"
+      - "/opt/devkitpro/portlibs/wiiu/"
+      - "/opt/devkitpro/portlibs/ppc/bin/"
+      - "/opt/devkitpro/portlibs/ppc/sbin/"
+      - "/opt/devkitpro/portlibs/ppc/"
+      - "/opt/devkitpro/wut/bin/"
+      - "/opt/devkitpro/wut/sbin/"
+      - "/opt/devkitpro/wut/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    found: "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-objdump"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/portlibs/wiiu"
+        - "/opt/devkitpro/portlibs/ppc"
+        - "/opt/devkitpro/wut"
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-objcopy"
+      - "objcopy"
+    candidate_directories:
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/"
+      - "/opt/devkitpro/portlibs/wiiu/"
+      - "/opt/devkitpro/portlibs/ppc/bin/"
+      - "/opt/devkitpro/portlibs/ppc/sbin/"
+      - "/opt/devkitpro/portlibs/ppc/"
+      - "/opt/devkitpro/wut/bin/"
+      - "/opt/devkitpro/wut/sbin/"
+      - "/opt/devkitpro/wut/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    found: "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-objcopy"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/portlibs/wiiu"
+        - "/opt/devkitpro/portlibs/ppc"
+        - "/opt/devkitpro/wut"
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-readelf"
+      - "readelf"
+    candidate_directories:
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/"
+      - "/opt/devkitpro/portlibs/wiiu/"
+      - "/opt/devkitpro/portlibs/ppc/bin/"
+      - "/opt/devkitpro/portlibs/ppc/sbin/"
+      - "/opt/devkitpro/portlibs/ppc/"
+      - "/opt/devkitpro/wut/bin/"
+      - "/opt/devkitpro/wut/sbin/"
+      - "/opt/devkitpro/wut/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    found: "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-readelf"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/portlibs/wiiu"
+        - "/opt/devkitpro/portlibs/ppc"
+        - "/opt/devkitpro/wut"
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-dlltool"
+      - "dlltool"
+    candidate_directories:
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/"
+      - "/opt/devkitpro/portlibs/wiiu/"
+      - "/opt/devkitpro/portlibs/ppc/bin/"
+      - "/opt/devkitpro/portlibs/ppc/sbin/"
+      - "/opt/devkitpro/portlibs/ppc/"
+      - "/opt/devkitpro/wut/bin/"
+      - "/opt/devkitpro/wut/sbin/"
+      - "/opt/devkitpro/wut/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    searched_directories:
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-dlltool"
+      - "/opt/devkitpro/portlibs/wiiu/bin/powerpc-eabi-dlltool"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/powerpc-eabi-dlltool"
+      - "/opt/devkitpro/portlibs/wiiu/powerpc-eabi-dlltool"
+      - "/opt/devkitpro/portlibs/ppc/bin/powerpc-eabi-dlltool"
+      - "/opt/devkitpro/portlibs/ppc/sbin/powerpc-eabi-dlltool"
+      - "/opt/devkitpro/portlibs/ppc/powerpc-eabi-dlltool"
+      - "/opt/devkitpro/wut/bin/powerpc-eabi-dlltool"
+      - "/opt/devkitpro/wut/sbin/powerpc-eabi-dlltool"
+      - "/opt/devkitpro/wut/powerpc-eabi-dlltool"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-dlltool"
+      - "/opt/devkitpro/devkitPPC/sbin/powerpc-eabi-dlltool"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi-dlltool"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/powerpc-eabi-dlltool"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/powerpc-eabi-dlltool"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/powerpc-eabi-dlltool"
+      - "/opt/devkitpro/tools/bin/powerpc-eabi-dlltool"
+      - "/opt/devkitpro/tools/sbin/powerpc-eabi-dlltool"
+      - "/opt/devkitpro/tools/powerpc-eabi-dlltool"
+      - "/home/fuckingfuck81/.local/bin/powerpc-eabi-dlltool"
+      - "/usr/local/sbin/powerpc-eabi-dlltool"
+      - "/usr/local/bin/powerpc-eabi-dlltool"
+      - "/usr/sbin/powerpc-eabi-dlltool"
+      - "/usr/bin/powerpc-eabi-dlltool"
+      - "/sbin/powerpc-eabi-dlltool"
+      - "/bin/powerpc-eabi-dlltool"
+      - "/usr/games/powerpc-eabi-dlltool"
+      - "/usr/local/games/powerpc-eabi-dlltool"
+      - "/snap/bin/powerpc-eabi-dlltool"
+      - "/home/fuckingfuck81/.winemonogame/powerpc-eabi-dlltool"
+      - "/opt/devkitpro/devkitPPC/bin/dlltool"
+      - "/opt/devkitpro/portlibs/wiiu/bin/dlltool"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/dlltool"
+      - "/opt/devkitpro/portlibs/wiiu/dlltool"
+      - "/opt/devkitpro/portlibs/ppc/bin/dlltool"
+      - "/opt/devkitpro/portlibs/ppc/sbin/dlltool"
+      - "/opt/devkitpro/portlibs/ppc/dlltool"
+      - "/opt/devkitpro/wut/bin/dlltool"
+      - "/opt/devkitpro/wut/sbin/dlltool"
+      - "/opt/devkitpro/wut/dlltool"
+      - "/opt/devkitpro/devkitPPC/bin/dlltool"
+      - "/opt/devkitpro/devkitPPC/sbin/dlltool"
+      - "/opt/devkitpro/devkitPPC/dlltool"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/dlltool"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/dlltool"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/dlltool"
+      - "/opt/devkitpro/tools/bin/dlltool"
+      - "/opt/devkitpro/tools/sbin/dlltool"
+      - "/opt/devkitpro/tools/dlltool"
+      - "/home/fuckingfuck81/.local/bin/dlltool"
+      - "/usr/local/sbin/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/usr/sbin/dlltool"
+      - "/usr/bin/dlltool"
+      - "/sbin/dlltool"
+      - "/bin/dlltool"
+      - "/usr/games/dlltool"
+      - "/usr/local/games/dlltool"
+      - "/snap/bin/dlltool"
+      - "/home/fuckingfuck81/.winemonogame/dlltool"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/portlibs/wiiu"
+        - "/opt/devkitpro/portlibs/ppc"
+        - "/opt/devkitpro/wut"
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-addr2line"
+      - "addr2line"
+    candidate_directories:
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/"
+      - "/opt/devkitpro/portlibs/wiiu/"
+      - "/opt/devkitpro/portlibs/ppc/bin/"
+      - "/opt/devkitpro/portlibs/ppc/sbin/"
+      - "/opt/devkitpro/portlibs/ppc/"
+      - "/opt/devkitpro/wut/bin/"
+      - "/opt/devkitpro/wut/sbin/"
+      - "/opt/devkitpro/wut/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    found: "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-addr2line"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/portlibs/wiiu"
+        - "/opt/devkitpro/portlibs/ppc"
+        - "/opt/devkitpro/wut"
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-tapi"
+      - "tapi"
+    candidate_directories:
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/"
+      - "/opt/devkitpro/portlibs/wiiu/"
+      - "/opt/devkitpro/portlibs/ppc/bin/"
+      - "/opt/devkitpro/portlibs/ppc/sbin/"
+      - "/opt/devkitpro/portlibs/ppc/"
+      - "/opt/devkitpro/wut/bin/"
+      - "/opt/devkitpro/wut/sbin/"
+      - "/opt/devkitpro/wut/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    searched_directories:
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-tapi"
+      - "/opt/devkitpro/portlibs/wiiu/bin/powerpc-eabi-tapi"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/powerpc-eabi-tapi"
+      - "/opt/devkitpro/portlibs/wiiu/powerpc-eabi-tapi"
+      - "/opt/devkitpro/portlibs/ppc/bin/powerpc-eabi-tapi"
+      - "/opt/devkitpro/portlibs/ppc/sbin/powerpc-eabi-tapi"
+      - "/opt/devkitpro/portlibs/ppc/powerpc-eabi-tapi"
+      - "/opt/devkitpro/wut/bin/powerpc-eabi-tapi"
+      - "/opt/devkitpro/wut/sbin/powerpc-eabi-tapi"
+      - "/opt/devkitpro/wut/powerpc-eabi-tapi"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-tapi"
+      - "/opt/devkitpro/devkitPPC/sbin/powerpc-eabi-tapi"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi-tapi"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/powerpc-eabi-tapi"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/powerpc-eabi-tapi"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/powerpc-eabi-tapi"
+      - "/opt/devkitpro/tools/bin/powerpc-eabi-tapi"
+      - "/opt/devkitpro/tools/sbin/powerpc-eabi-tapi"
+      - "/opt/devkitpro/tools/powerpc-eabi-tapi"
+      - "/home/fuckingfuck81/.local/bin/powerpc-eabi-tapi"
+      - "/usr/local/sbin/powerpc-eabi-tapi"
+      - "/usr/local/bin/powerpc-eabi-tapi"
+      - "/usr/sbin/powerpc-eabi-tapi"
+      - "/usr/bin/powerpc-eabi-tapi"
+      - "/sbin/powerpc-eabi-tapi"
+      - "/bin/powerpc-eabi-tapi"
+      - "/usr/games/powerpc-eabi-tapi"
+      - "/usr/local/games/powerpc-eabi-tapi"
+      - "/snap/bin/powerpc-eabi-tapi"
+      - "/home/fuckingfuck81/.winemonogame/powerpc-eabi-tapi"
+      - "/opt/devkitpro/devkitPPC/bin/tapi"
+      - "/opt/devkitpro/portlibs/wiiu/bin/tapi"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/tapi"
+      - "/opt/devkitpro/portlibs/wiiu/tapi"
+      - "/opt/devkitpro/portlibs/ppc/bin/tapi"
+      - "/opt/devkitpro/portlibs/ppc/sbin/tapi"
+      - "/opt/devkitpro/portlibs/ppc/tapi"
+      - "/opt/devkitpro/wut/bin/tapi"
+      - "/opt/devkitpro/wut/sbin/tapi"
+      - "/opt/devkitpro/wut/tapi"
+      - "/opt/devkitpro/devkitPPC/bin/tapi"
+      - "/opt/devkitpro/devkitPPC/sbin/tapi"
+      - "/opt/devkitpro/devkitPPC/tapi"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/tapi"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/tapi"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/tapi"
+      - "/opt/devkitpro/tools/bin/tapi"
+      - "/opt/devkitpro/tools/sbin/tapi"
+      - "/opt/devkitpro/tools/tapi"
+      - "/home/fuckingfuck81/.local/bin/tapi"
+      - "/usr/local/sbin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/usr/sbin/tapi"
+      - "/usr/bin/tapi"
+      - "/sbin/tapi"
+      - "/bin/tapi"
+      - "/usr/games/tapi"
+      - "/usr/local/games/tapi"
+      - "/snap/bin/tapi"
+      - "/home/fuckingfuck81/.winemonogame/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/portlibs/wiiu"
+        - "/opt/devkitpro/portlibs/ppc"
+        - "/opt/devkitpro/wut"
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-gcc-ar-16.1"
+      - "powerpc-eabi-gcc-ar-16"
+      - "powerpc-eabi-gcc-ar16"
+      - "powerpc-eabi-gcc-ar"
+    candidate_directories:
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/"
+      - "/opt/devkitpro/portlibs/wiiu/"
+      - "/opt/devkitpro/portlibs/ppc/bin/"
+      - "/opt/devkitpro/portlibs/ppc/sbin/"
+      - "/opt/devkitpro/portlibs/ppc/"
+      - "/opt/devkitpro/wut/bin/"
+      - "/opt/devkitpro/wut/sbin/"
+      - "/opt/devkitpro/wut/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    searched_directories:
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/portlibs/wiiu/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/portlibs/wiiu/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/portlibs/ppc/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/portlibs/ppc/sbin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/portlibs/ppc/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/wut/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/wut/sbin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/wut/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/devkitPPC/sbin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/tools/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/tools/sbin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/tools/powerpc-eabi-gcc-ar-16.1"
+      - "/home/fuckingfuck81/.local/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/usr/local/sbin/powerpc-eabi-gcc-ar-16.1"
+      - "/usr/local/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/usr/sbin/powerpc-eabi-gcc-ar-16.1"
+      - "/usr/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/sbin/powerpc-eabi-gcc-ar-16.1"
+      - "/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/usr/games/powerpc-eabi-gcc-ar-16.1"
+      - "/usr/local/games/powerpc-eabi-gcc-ar-16.1"
+      - "/snap/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/home/fuckingfuck81/.winemonogame/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/portlibs/wiiu/bin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/portlibs/wiiu/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/portlibs/ppc/bin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/portlibs/ppc/sbin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/portlibs/ppc/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/wut/bin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/wut/sbin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/wut/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/devkitPPC/sbin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/tools/bin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/tools/sbin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/tools/powerpc-eabi-gcc-ar-16"
+      - "/home/fuckingfuck81/.local/bin/powerpc-eabi-gcc-ar-16"
+      - "/usr/local/sbin/powerpc-eabi-gcc-ar-16"
+      - "/usr/local/bin/powerpc-eabi-gcc-ar-16"
+      - "/usr/sbin/powerpc-eabi-gcc-ar-16"
+      - "/usr/bin/powerpc-eabi-gcc-ar-16"
+      - "/sbin/powerpc-eabi-gcc-ar-16"
+      - "/bin/powerpc-eabi-gcc-ar-16"
+      - "/usr/games/powerpc-eabi-gcc-ar-16"
+      - "/usr/local/games/powerpc-eabi-gcc-ar-16"
+      - "/snap/bin/powerpc-eabi-gcc-ar-16"
+      - "/home/fuckingfuck81/.winemonogame/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/portlibs/wiiu/bin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/portlibs/wiiu/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/portlibs/ppc/bin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/portlibs/ppc/sbin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/portlibs/ppc/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/wut/bin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/wut/sbin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/wut/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/devkitPPC/sbin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/tools/bin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/tools/sbin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/tools/powerpc-eabi-gcc-ar16"
+      - "/home/fuckingfuck81/.local/bin/powerpc-eabi-gcc-ar16"
+      - "/usr/local/sbin/powerpc-eabi-gcc-ar16"
+      - "/usr/local/bin/powerpc-eabi-gcc-ar16"
+      - "/usr/sbin/powerpc-eabi-gcc-ar16"
+      - "/usr/bin/powerpc-eabi-gcc-ar16"
+      - "/sbin/powerpc-eabi-gcc-ar16"
+      - "/bin/powerpc-eabi-gcc-ar16"
+      - "/usr/games/powerpc-eabi-gcc-ar16"
+      - "/usr/local/games/powerpc-eabi-gcc-ar16"
+      - "/snap/bin/powerpc-eabi-gcc-ar16"
+      - "/home/fuckingfuck81/.winemonogame/powerpc-eabi-gcc-ar16"
+    found: "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ar"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/portlibs/wiiu"
+        - "/opt/devkitpro/portlibs/ppc"
+        - "/opt/devkitpro/wut"
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-gcc-ranlib-16.1"
+      - "powerpc-eabi-gcc-ranlib-16"
+      - "powerpc-eabi-gcc-ranlib16"
+      - "powerpc-eabi-gcc-ranlib"
+    candidate_directories:
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/"
+      - "/opt/devkitpro/portlibs/wiiu/"
+      - "/opt/devkitpro/portlibs/ppc/bin/"
+      - "/opt/devkitpro/portlibs/ppc/sbin/"
+      - "/opt/devkitpro/portlibs/ppc/"
+      - "/opt/devkitpro/wut/bin/"
+      - "/opt/devkitpro/wut/sbin/"
+      - "/opt/devkitpro/wut/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    searched_directories:
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/portlibs/wiiu/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/portlibs/wiiu/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/portlibs/ppc/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/portlibs/ppc/sbin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/portlibs/ppc/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/wut/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/wut/sbin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/wut/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/devkitPPC/sbin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/tools/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/tools/sbin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/tools/powerpc-eabi-gcc-ranlib-16.1"
+      - "/home/fuckingfuck81/.local/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/usr/local/sbin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/usr/local/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/usr/sbin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/usr/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/sbin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/usr/games/powerpc-eabi-gcc-ranlib-16.1"
+      - "/usr/local/games/powerpc-eabi-gcc-ranlib-16.1"
+      - "/snap/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/home/fuckingfuck81/.winemonogame/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/portlibs/wiiu/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/portlibs/wiiu/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/portlibs/ppc/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/portlibs/ppc/sbin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/portlibs/ppc/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/wut/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/wut/sbin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/wut/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/devkitPPC/sbin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/tools/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/tools/sbin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/tools/powerpc-eabi-gcc-ranlib-16"
+      - "/home/fuckingfuck81/.local/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/usr/local/sbin/powerpc-eabi-gcc-ranlib-16"
+      - "/usr/local/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/usr/sbin/powerpc-eabi-gcc-ranlib-16"
+      - "/usr/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/sbin/powerpc-eabi-gcc-ranlib-16"
+      - "/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/usr/games/powerpc-eabi-gcc-ranlib-16"
+      - "/usr/local/games/powerpc-eabi-gcc-ranlib-16"
+      - "/snap/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/home/fuckingfuck81/.winemonogame/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/portlibs/wiiu/bin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/portlibs/wiiu/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/portlibs/ppc/bin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/portlibs/ppc/sbin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/portlibs/ppc/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/wut/bin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/wut/sbin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/wut/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/devkitPPC/sbin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/tools/bin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/tools/sbin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/tools/powerpc-eabi-gcc-ranlib16"
+      - "/home/fuckingfuck81/.local/bin/powerpc-eabi-gcc-ranlib16"
+      - "/usr/local/sbin/powerpc-eabi-gcc-ranlib16"
+      - "/usr/local/bin/powerpc-eabi-gcc-ranlib16"
+      - "/usr/sbin/powerpc-eabi-gcc-ranlib16"
+      - "/usr/bin/powerpc-eabi-gcc-ranlib16"
+      - "/sbin/powerpc-eabi-gcc-ranlib16"
+      - "/bin/powerpc-eabi-gcc-ranlib16"
+      - "/usr/games/powerpc-eabi-gcc-ranlib16"
+      - "/usr/local/games/powerpc-eabi-gcc-ranlib16"
+      - "/snap/bin/powerpc-eabi-gcc-ranlib16"
+      - "/home/fuckingfuck81/.winemonogame/powerpc-eabi-gcc-ranlib16"
+    found: "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/portlibs/wiiu"
+        - "/opt/devkitpro/portlibs/ppc"
+        - "/opt/devkitpro/wut"
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/usr/share/cmake-4.2/Modules/"
+      - "/opt/devkitpro/cmake/"
+    found: "/usr/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/portlibs/wiiu"
+        - "/opt/devkitpro/portlibs/ppc"
+        - "/opt/devkitpro/wut"
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /opt/devkitpro/devkitPPC/bin/powerpc-eabi-g++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      /opt/devkitpro/devkitPPC/powerpc-eabi/bin/ld: warning: cannot find entry symbol _start; defaulting to 018000b8
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/4.2.3/CompilerIdCXX/a.out
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-gcc-ar-16.1"
+      - "powerpc-eabi-gcc-ar-16"
+      - "powerpc-eabi-gcc-ar16"
+      - "powerpc-eabi-gcc-ar"
+    candidate_directories:
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/"
+      - "/opt/devkitpro/portlibs/wiiu/"
+      - "/opt/devkitpro/portlibs/ppc/bin/"
+      - "/opt/devkitpro/portlibs/ppc/sbin/"
+      - "/opt/devkitpro/portlibs/ppc/"
+      - "/opt/devkitpro/wut/bin/"
+      - "/opt/devkitpro/wut/sbin/"
+      - "/opt/devkitpro/wut/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    searched_directories:
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/portlibs/wiiu/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/portlibs/wiiu/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/portlibs/ppc/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/portlibs/ppc/sbin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/portlibs/ppc/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/wut/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/wut/sbin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/wut/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/devkitPPC/sbin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/tools/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/tools/sbin/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/tools/powerpc-eabi-gcc-ar-16.1"
+      - "/home/fuckingfuck81/.local/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/usr/local/sbin/powerpc-eabi-gcc-ar-16.1"
+      - "/usr/local/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/usr/sbin/powerpc-eabi-gcc-ar-16.1"
+      - "/usr/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/sbin/powerpc-eabi-gcc-ar-16.1"
+      - "/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/usr/games/powerpc-eabi-gcc-ar-16.1"
+      - "/usr/local/games/powerpc-eabi-gcc-ar-16.1"
+      - "/snap/bin/powerpc-eabi-gcc-ar-16.1"
+      - "/home/fuckingfuck81/.winemonogame/powerpc-eabi-gcc-ar-16.1"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/portlibs/wiiu/bin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/portlibs/wiiu/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/portlibs/ppc/bin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/portlibs/ppc/sbin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/portlibs/ppc/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/wut/bin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/wut/sbin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/wut/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/devkitPPC/sbin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/tools/bin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/tools/sbin/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/tools/powerpc-eabi-gcc-ar-16"
+      - "/home/fuckingfuck81/.local/bin/powerpc-eabi-gcc-ar-16"
+      - "/usr/local/sbin/powerpc-eabi-gcc-ar-16"
+      - "/usr/local/bin/powerpc-eabi-gcc-ar-16"
+      - "/usr/sbin/powerpc-eabi-gcc-ar-16"
+      - "/usr/bin/powerpc-eabi-gcc-ar-16"
+      - "/sbin/powerpc-eabi-gcc-ar-16"
+      - "/bin/powerpc-eabi-gcc-ar-16"
+      - "/usr/games/powerpc-eabi-gcc-ar-16"
+      - "/usr/local/games/powerpc-eabi-gcc-ar-16"
+      - "/snap/bin/powerpc-eabi-gcc-ar-16"
+      - "/home/fuckingfuck81/.winemonogame/powerpc-eabi-gcc-ar-16"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/portlibs/wiiu/bin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/portlibs/wiiu/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/portlibs/ppc/bin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/portlibs/ppc/sbin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/portlibs/ppc/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/wut/bin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/wut/sbin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/wut/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/devkitPPC/sbin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/tools/bin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/tools/sbin/powerpc-eabi-gcc-ar16"
+      - "/opt/devkitpro/tools/powerpc-eabi-gcc-ar16"
+      - "/home/fuckingfuck81/.local/bin/powerpc-eabi-gcc-ar16"
+      - "/usr/local/sbin/powerpc-eabi-gcc-ar16"
+      - "/usr/local/bin/powerpc-eabi-gcc-ar16"
+      - "/usr/sbin/powerpc-eabi-gcc-ar16"
+      - "/usr/bin/powerpc-eabi-gcc-ar16"
+      - "/sbin/powerpc-eabi-gcc-ar16"
+      - "/bin/powerpc-eabi-gcc-ar16"
+      - "/usr/games/powerpc-eabi-gcc-ar16"
+      - "/usr/local/games/powerpc-eabi-gcc-ar16"
+      - "/snap/bin/powerpc-eabi-gcc-ar16"
+      - "/home/fuckingfuck81/.winemonogame/powerpc-eabi-gcc-ar16"
+    found: "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ar"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/portlibs/wiiu"
+        - "/opt/devkitpro/portlibs/ppc"
+        - "/opt/devkitpro/wut"
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "powerpc-eabi-gcc-ranlib-16.1"
+      - "powerpc-eabi-gcc-ranlib-16"
+      - "powerpc-eabi-gcc-ranlib16"
+      - "powerpc-eabi-gcc-ranlib"
+    candidate_directories:
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/bin/"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/"
+      - "/opt/devkitpro/portlibs/wiiu/"
+      - "/opt/devkitpro/portlibs/ppc/bin/"
+      - "/opt/devkitpro/portlibs/ppc/sbin/"
+      - "/opt/devkitpro/portlibs/ppc/"
+      - "/opt/devkitpro/wut/bin/"
+      - "/opt/devkitpro/wut/sbin/"
+      - "/opt/devkitpro/wut/"
+      - "/opt/devkitpro/devkitPPC/bin/"
+      - "/opt/devkitpro/devkitPPC/sbin/"
+      - "/opt/devkitpro/devkitPPC/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/"
+      - "/opt/devkitpro/tools/bin/"
+      - "/opt/devkitpro/tools/sbin/"
+      - "/opt/devkitpro/tools/"
+      - "/home/fuckingfuck81/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/snap/bin/"
+      - "/home/fuckingfuck81/.winemonogame/"
+    searched_directories:
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/portlibs/wiiu/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/portlibs/wiiu/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/portlibs/ppc/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/portlibs/ppc/sbin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/portlibs/ppc/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/wut/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/wut/sbin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/wut/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/devkitPPC/sbin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/tools/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/tools/sbin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/tools/powerpc-eabi-gcc-ranlib-16.1"
+      - "/home/fuckingfuck81/.local/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/usr/local/sbin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/usr/local/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/usr/sbin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/usr/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/sbin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/usr/games/powerpc-eabi-gcc-ranlib-16.1"
+      - "/usr/local/games/powerpc-eabi-gcc-ranlib-16.1"
+      - "/snap/bin/powerpc-eabi-gcc-ranlib-16.1"
+      - "/home/fuckingfuck81/.winemonogame/powerpc-eabi-gcc-ranlib-16.1"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/portlibs/wiiu/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/portlibs/wiiu/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/portlibs/ppc/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/portlibs/ppc/sbin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/portlibs/ppc/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/wut/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/wut/sbin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/wut/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/devkitPPC/sbin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/tools/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/tools/sbin/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/tools/powerpc-eabi-gcc-ranlib-16"
+      - "/home/fuckingfuck81/.local/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/usr/local/sbin/powerpc-eabi-gcc-ranlib-16"
+      - "/usr/local/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/usr/sbin/powerpc-eabi-gcc-ranlib-16"
+      - "/usr/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/sbin/powerpc-eabi-gcc-ranlib-16"
+      - "/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/usr/games/powerpc-eabi-gcc-ranlib-16"
+      - "/usr/local/games/powerpc-eabi-gcc-ranlib-16"
+      - "/snap/bin/powerpc-eabi-gcc-ranlib-16"
+      - "/home/fuckingfuck81/.winemonogame/powerpc-eabi-gcc-ranlib-16"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/portlibs/wiiu/bin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/portlibs/wiiu/sbin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/portlibs/wiiu/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/portlibs/ppc/bin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/portlibs/ppc/sbin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/portlibs/ppc/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/wut/bin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/wut/sbin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/wut/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/devkitPPC/sbin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/bin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/sbin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/tools/bin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/tools/sbin/powerpc-eabi-gcc-ranlib16"
+      - "/opt/devkitpro/tools/powerpc-eabi-gcc-ranlib16"
+      - "/home/fuckingfuck81/.local/bin/powerpc-eabi-gcc-ranlib16"
+      - "/usr/local/sbin/powerpc-eabi-gcc-ranlib16"
+      - "/usr/local/bin/powerpc-eabi-gcc-ranlib16"
+      - "/usr/sbin/powerpc-eabi-gcc-ranlib16"
+      - "/usr/bin/powerpc-eabi-gcc-ranlib16"
+      - "/sbin/powerpc-eabi-gcc-ranlib16"
+      - "/bin/powerpc-eabi-gcc-ranlib16"
+      - "/usr/games/powerpc-eabi-gcc-ranlib16"
+      - "/usr/local/games/powerpc-eabi-gcc-ranlib16"
+      - "/snap/bin/powerpc-eabi-gcc-ranlib16"
+      - "/home/fuckingfuck81/.winemonogame/powerpc-eabi-gcc-ranlib16"
+    found: "/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc-ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/portlibs/wiiu"
+        - "/opt/devkitpro/portlibs/ppc"
+        - "/opt/devkitpro/wut"
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+      CMAKE_SYSTEM_PROGRAM_PATH:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/CMakeScratch/TryCompile-f9yseY"
+      binary: "/home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/CMakeScratch/TryCompile-f9yseY"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-mcpu=750 -meabi -mhard-float -ffunction-sections -fdata-sections -DESPRESSO -D__WIIU__ -D__WUT__"
+      CMAKE_C_FLAGS_DEBUG: "-g -Og -DDEBUG"
+      CMAKE_EXE_LINKER_FLAGS: "-L/opt/devkitpro/wut/lib -L/opt/devkitpro/portlibs/wiiu/lib -L/opt/devkitpro/portlibs/ppc/lib -specs=/opt/devkitpro/wut/share/wut.specs"
+      CMAKE_MODULE_PATH: "/opt/devkitpro/cmake;/opt/devkitpro/cmake"
+      CMAKE_USER_MAKE_RULES_OVERRIDE: "/opt/devkitpro/cmake/dkp-rule-overrides.cmake"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/CMakeScratch/TryCompile-f9yseY'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_abb51/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_abb51.dir/build.make CMakeFiles/cmTC_abb51.dir/build
+        gmake[1]: Entering directory '/home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/CMakeScratch/TryCompile-f9yseY'
+        Building C object CMakeFiles/cmTC_abb51.dir/CMakeCCompilerABI.o
+        /opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc  -isystem /opt/devkitpro/wut/include -mcpu=750 -meabi -mhard-float -ffunction-sections -fdata-sections -DESPRESSO -D__WIIU__ -D__WUT__  -g -O2 -DNDEBUG   -v -o CMakeFiles/cmTC_abb51.dir/CMakeCCompilerABI.o -c /usr/share/cmake-4.2/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc
+        Target: powerpc-eabi
+        Configured with: /home/davem/projects/devkitpro/tool-packages/devkitppc/gcc/src/gcc-16.1.0/configure --target=powerpc-eabi --build=x86_64-linux-gnu --host=x86_64-linux-gnu --prefix=/opt/devkitpro/devkitPPC --enable-languages=c,c++,objc,lto --enable-lto --with-cpu=750 --disable-nls --disable-shared --enable-threads=posix --disable-multilib --disable-win32-registry --disable-libstdcxx-pch --disable-libstdcxx-verbose --enable-libstdcxx-time=yes --enable-libstdcxx-filesystem-ts --disable-tm-clone-registry --disable-__cxa_atexit --disable-libssp --enable-cxx-flags='-ffunction-sections -fdata-sections' --with-newlib --with-native-system-header-dir=/include --with-sysroot=/opt/devkitpro/devkitPPC/powerpc-eabi --with-system-zlib --disable-tm-clone-registry --with-bugurl=https://devkitpro.org --with-pkgversion=devkitPPC --with-gmp=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-mpfr=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-mpc=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-isl=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-zstd=/opt/devkitpro/crosstools/x86_64-linux-gnu
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.1.0 (devkitPPC) 
+        COLLECT_GCC_OPTIONS='-isystem' '/opt/devkitpro/wut/include' '-mcpu=750' '-meabi' '-mhard-float' '-ffunction-sections' '-fdata-sections' '-D' 'ESPRESSO' '-D' '__WIIU__' '-D' '__WUT__' '-g' '-O2' '-D' 'NDEBUG' '-v' '-o' 'CMakeFiles/cmTC_abb51.dir/CMakeCCompilerABI.o' '-c' '-dumpdir' 'CMakeFiles/cmTC_abb51.dir/'
+         /opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/cc1 -quiet -v -D ESPRESSO -D __WIIU__ -D __WUT__ -D NDEBUG -isystem /opt/devkitpro/wut/include /usr/share/cmake-4.2/Modules/CMakeCCompilerABI.c -mcall-sysv -quiet -dumpdir CMakeFiles/cmTC_abb51.dir/ -dumpbase CMakeCCompilerABI.c -dumpbase-ext .c -mcpu=750 -meabi -mhard-float -g -O2 -version -ffunction-sections -fdata-sections -o /tmp/ccspXy2h.s
+        GNU C23 (devkitPPC) version 16.1.0 (powerpc-eabi)
+        	compiled by GNU C version 12.2.0, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.26-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/opt/devkitpro/devkitPPC/powerpc-eabi/usr/local/include"
+        ignoring duplicate directory "/opt/devkitpro/devkitPPC/powerpc-eabi/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /opt/devkitpro/wut/include
+         /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include
+         /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include-fixed
+         /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/include
+        End of search list.
+        Compiler executable checksum: 85017ad33d57fa6816c76c8bae3e12c5
+        COLLECT_GCC_OPTIONS='-isystem' '/opt/devkitpro/wut/include' '-mcpu=750' '-meabi' '-mhard-float' '-ffunction-sections' '-fdata-sections' '-D' 'ESPRESSO' '-D' '__WIIU__' '-D' '__WUT__' '-g' '-O2' '-D' 'NDEBUG' '-v' '-o' 'CMakeFiles/cmTC_abb51.dir/CMakeCCompilerABI.o' '-c' '-dumpdir' 'CMakeFiles/cmTC_abb51.dir/'
+         /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/bin/as -mppc -many -mbig -o CMakeFiles/cmTC_abb51.dir/CMakeCCompilerABI.o /tmp/ccspXy2h.s
+        COMPILER_PATH=/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/bin/
+        LIBRARY_PATH=/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/lib/:/opt/devkitpro/devkitPPC/powerpc-eabi/lib/
+        COLLECT_GCC_OPTIONS='-isystem' '/opt/devkitpro/wut/include' '-mcpu=750' '-meabi' '-mhard-float' '-ffunction-sections' '-fdata-sections' '-D' 'ESPRESSO' '-D' '__WIIU__' '-D' '__WUT__' '-g' '-O2' '-D' 'NDEBUG' '-v' '-o' 'CMakeFiles/cmTC_abb51.dir/CMakeCCompilerABI.o' '-c' '-dumpdir' 'CMakeFiles/cmTC_abb51.dir/CMakeCCompilerABI.'
+        Linking C executable cmTC_abb51.elf
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_abb51.dir/link.txt --verbose=1
+        Using built-in specs.
+        Reading specs from /opt/devkitpro/wut/share/wut.specs
+        rename spec link to old_link
+        COLLECT_GCC=/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc
+        COLLECT_LTO_WRAPPER=/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/lto-wrapper
+        Target: powerpc-eabi
+        Configured with: /home/davem/projects/devkitpro/tool-packages/devkitppc/gcc/src/gcc-16.1.0/configure --target=powerpc-eabi --build=x86_64-linux-gnu --host=x86_64-linux-gnu --prefix=/opt/devkitpro/devkitPPC --enable-languages=c,c++,objc,lto --enable-lto --with-cpu=750 --disable-nls --disable-shared --enable-threads=posix --disable-multilib --disable-win32-registry --disable-libstdcxx-pch --disable-libstdcxx-verbose --enable-libstdcxx-time=yes --enable-libstdcxx-filesystem-ts --disable-tm-clone-registry --disable-__cxa_atexit --disable-libssp --enable-cxx-flags='-ffunction-sections -fdata-sections' --with-newlib --with-native-system-header-dir=/include --with-sysroot=/opt/devkitpro/devkitPPC/powerpc-eabi --with-system-zlib --disable-tm-clone-registry --with-bugurl=https://devkitpro.org --with-pkgversion=devkitPPC --with-gmp=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-mpfr=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-mpc=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-isl=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-zstd=/opt/devkitpro/crosstools/x86_64-linux-gnu
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.1.0 (devkitPPC) 
+        COMPILER_PATH=/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/bin/
+        LIBRARY_PATH=/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/lib/:/opt/devkitpro/devkitPPC/powerpc-eabi/lib/
+        COLLECT_GCC_OPTIONS='-mcpu=750' '-meabi' '-mhard-float' '-ffunction-sections' '-fdata-sections' '-D' 'ESPRESSO' '-D' '__WIIU__' '-D' '__WUT__' '-g' '-O2' '-D' 'NDEBUG' '-L/opt/devkitpro/wut/lib' '-L/opt/devkitpro/portlibs/wiiu/lib' '-L/opt/devkitpro/portlibs/ppc/lib' '-specs=/opt/devkitpro/wut/share/wut.specs' '-v' '-o' 'cmTC_abb51.elf' '-dumpdir' 'cmTC_abb51.elf.'
+         /opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/collect2 -plugin /opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/liblto_plugin.so -plugin-opt=/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccxnkcgr.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lsysbase -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc --sysroot=/opt/devkitpro/devkitPPC/powerpc-eabi --eh-frame-hdr -V -dn -Bstatic -T /opt/devkitpro/wut/share/wut.ld --gc-sections --emit-relocs --no-eh-frame-hdr -z nocopyreloc -o cmTC_abb51.elf /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/ecrti.o /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/crtbegin.o -L/opt/devkitpro/wut/lib -L/opt/devkitpro/portlibs/wiiu/lib -L/opt/devkitpro/portlibs/ppc/lib -L/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0 -L/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/lib -L/opt/devkitpro/devkitPPC/powerpc-eabi/lib CMakeFiles/cmTC_abb51.dir/CMakeCCompilerABI.o -lwut -lm -lgcc --start-group -lsysbase -lc --end-group -lgcc /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/crtend.o /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/ecrtn.o
+        GNU ld (GNU Binutils) 2.46.0.20260210
+          Supported emulations:
+           elf32ppc
+           elf32ppclinux
+           elf32lppc
+           elf32lppclinux
+           elf64ppc
+           elf64lppc
+           elf32ppcsim
+           elf32lppcsim
+        COLLECT_GCC_OPTIONS='-mcpu=750' '-meabi' '-mhard-float' '-ffunction-sections' '-fdata-sections' '-D' 'ESPRESSO' '-D' '__WIIU__' '-D' '__WUT__' '-g' '-O2' '-D' 'NDEBUG' '-L/opt/devkitpro/wut/lib' '-L/opt/devkitpro/portlibs/wiiu/lib' '-L/opt/devkitpro/portlibs/ppc/lib' '-specs=/opt/devkitpro/wut/share/wut.specs' '-v' '-o' 'cmTC_abb51.elf' '-dumpdir' 'cmTC_abb51.elf.'
+        /opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc -mcpu=750 -meabi -mhard-float -ffunction-sections -fdata-sections -DESPRESSO -D__WIIU__ -D__WUT__  -g -O2 -DNDEBUG -L/opt/devkitpro/wut/lib -L/opt/devkitpro/portlibs/wiiu/lib -L/opt/devkitpro/portlibs/ppc/lib -specs=/opt/devkitpro/wut/share/wut.specs -v CMakeFiles/cmTC_abb51.dir/CMakeCCompilerABI.o -o cmTC_abb51.elf  -lwut -lm
+        gmake[1]: Leaving directory '/home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/CMakeScratch/TryCompile-f9yseY'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "/usr/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/opt/devkitpro/wut/include]
+          add: [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include]
+          add: [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include-fixed]
+          add: [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/include]
+        end of search list found
+        collapse include dir [/opt/devkitpro/wut/include] ==> [/opt/devkitpro/wut/include]
+        collapse include dir [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include] ==> [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include]
+        collapse include dir [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include-fixed] ==> [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include-fixed]
+        collapse include dir [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/include] ==> [/opt/devkitpro/devkitPPC/powerpc-eabi/include]
+        implicit include dirs: [/opt/devkitpro/wut/include;/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include;/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include-fixed;/opt/devkitpro/devkitPPC/powerpc-eabi/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "/usr/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/CMakeScratch/TryCompile-f9yseY']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_abb51/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_abb51.dir/build.make CMakeFiles/cmTC_abb51.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/CMakeScratch/TryCompile-f9yseY']
+        ignore line: [Building C object CMakeFiles/cmTC_abb51.dir/CMakeCCompilerABI.o]
+        ignore line: [/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc  -isystem /opt/devkitpro/wut/include -mcpu=750 -meabi -mhard-float -ffunction-sections -fdata-sections -DESPRESSO -D__WIIU__ -D__WUT__  -g -O2 -DNDEBUG   -v -o CMakeFiles/cmTC_abb51.dir/CMakeCCompilerABI.o -c /usr/share/cmake-4.2/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc]
+        ignore line: [Target: powerpc-eabi]
+        ignore line: [Configured with: /home/davem/projects/devkitpro/tool-packages/devkitppc/gcc/src/gcc-16.1.0/configure --target=powerpc-eabi --build=x86_64-linux-gnu --host=x86_64-linux-gnu --prefix=/opt/devkitpro/devkitPPC --enable-languages=c c++ objc lto --enable-lto --with-cpu=750 --disable-nls --disable-shared --enable-threads=posix --disable-multilib --disable-win32-registry --disable-libstdcxx-pch --disable-libstdcxx-verbose --enable-libstdcxx-time=yes --enable-libstdcxx-filesystem-ts --disable-tm-clone-registry --disable-__cxa_atexit --disable-libssp --enable-cxx-flags='-ffunction-sections -fdata-sections' --with-newlib --with-native-system-header-dir=/include --with-sysroot=/opt/devkitpro/devkitPPC/powerpc-eabi --with-system-zlib --disable-tm-clone-registry --with-bugurl=https://devkitpro.org --with-pkgversion=devkitPPC --with-gmp=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-mpfr=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-mpc=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-isl=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-zstd=/opt/devkitpro/crosstools/x86_64-linux-gnu]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.1.0 (devkitPPC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-isystem' '/opt/devkitpro/wut/include' '-mcpu=750' '-meabi' '-mhard-float' '-ffunction-sections' '-fdata-sections' '-D' 'ESPRESSO' '-D' '__WIIU__' '-D' '__WUT__' '-g' '-O2' '-D' 'NDEBUG' '-v' '-o' 'CMakeFiles/cmTC_abb51.dir/CMakeCCompilerABI.o' '-c' '-dumpdir' 'CMakeFiles/cmTC_abb51.dir/']
+        ignore line: [ /opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/cc1 -quiet -v -D ESPRESSO -D __WIIU__ -D __WUT__ -D NDEBUG -isystem /opt/devkitpro/wut/include /usr/share/cmake-4.2/Modules/CMakeCCompilerABI.c -mcall-sysv -quiet -dumpdir CMakeFiles/cmTC_abb51.dir/ -dumpbase CMakeCCompilerABI.c -dumpbase-ext .c -mcpu=750 -meabi -mhard-float -g -O2 -version -ffunction-sections -fdata-sections -o /tmp/ccspXy2h.s]
+        ignore line: [GNU C23 (devkitPPC) version 16.1.0 (powerpc-eabi)]
+        ignore line: [	compiled by GNU C version 12.2.0  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.26-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/opt/devkitpro/devkitPPC/powerpc-eabi/usr/local/include"]
+        ignore line: [ignoring duplicate directory "/opt/devkitpro/devkitPPC/powerpc-eabi/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /opt/devkitpro/wut/include]
+        ignore line: [ /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include]
+        ignore line: [ /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include-fixed]
+        ignore line: [ /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 85017ad33d57fa6816c76c8bae3e12c5]
+        ignore line: [COLLECT_GCC_OPTIONS='-isystem' '/opt/devkitpro/wut/include' '-mcpu=750' '-meabi' '-mhard-float' '-ffunction-sections' '-fdata-sections' '-D' 'ESPRESSO' '-D' '__WIIU__' '-D' '__WUT__' '-g' '-O2' '-D' 'NDEBUG' '-v' '-o' 'CMakeFiles/cmTC_abb51.dir/CMakeCCompilerABI.o' '-c' '-dumpdir' 'CMakeFiles/cmTC_abb51.dir/']
+        ignore line: [ /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/bin/as -mppc -many -mbig -o CMakeFiles/cmTC_abb51.dir/CMakeCCompilerABI.o /tmp/ccspXy2h.s]
+        ignore line: [COMPILER_PATH=/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/bin/]
+        ignore line: [LIBRARY_PATH=/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/lib/:/opt/devkitpro/devkitPPC/powerpc-eabi/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-isystem' '/opt/devkitpro/wut/include' '-mcpu=750' '-meabi' '-mhard-float' '-ffunction-sections' '-fdata-sections' '-D' 'ESPRESSO' '-D' '__WIIU__' '-D' '__WUT__' '-g' '-O2' '-D' 'NDEBUG' '-v' '-o' 'CMakeFiles/cmTC_abb51.dir/CMakeCCompilerABI.o' '-c' '-dumpdir' 'CMakeFiles/cmTC_abb51.dir/CMakeCCompilerABI.']
+        ignore line: [Linking C executable cmTC_abb51.elf]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_abb51.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [Reading specs from /opt/devkitpro/wut/share/wut.specs]
+        ignore line: [rename spec link to old_link]
+        ignore line: [COLLECT_GCC=/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc]
+        ignore line: [COLLECT_LTO_WRAPPER=/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/lto-wrapper]
+        ignore line: [Target: powerpc-eabi]
+        ignore line: [Configured with: /home/davem/projects/devkitpro/tool-packages/devkitppc/gcc/src/gcc-16.1.0/configure --target=powerpc-eabi --build=x86_64-linux-gnu --host=x86_64-linux-gnu --prefix=/opt/devkitpro/devkitPPC --enable-languages=c c++ objc lto --enable-lto --with-cpu=750 --disable-nls --disable-shared --enable-threads=posix --disable-multilib --disable-win32-registry --disable-libstdcxx-pch --disable-libstdcxx-verbose --enable-libstdcxx-time=yes --enable-libstdcxx-filesystem-ts --disable-tm-clone-registry --disable-__cxa_atexit --disable-libssp --enable-cxx-flags='-ffunction-sections -fdata-sections' --with-newlib --with-native-system-header-dir=/include --with-sysroot=/opt/devkitpro/devkitPPC/powerpc-eabi --with-system-zlib --disable-tm-clone-registry --with-bugurl=https://devkitpro.org --with-pkgversion=devkitPPC --with-gmp=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-mpfr=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-mpc=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-isl=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-zstd=/opt/devkitpro/crosstools/x86_64-linux-gnu]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.1.0 (devkitPPC) ]
+        ignore line: [COMPILER_PATH=/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/bin/]
+        ignore line: [LIBRARY_PATH=/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/lib/:/opt/devkitpro/devkitPPC/powerpc-eabi/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=750' '-meabi' '-mhard-float' '-ffunction-sections' '-fdata-sections' '-D' 'ESPRESSO' '-D' '__WIIU__' '-D' '__WUT__' '-g' '-O2' '-D' 'NDEBUG' '-L/opt/devkitpro/wut/lib' '-L/opt/devkitpro/portlibs/wiiu/lib' '-L/opt/devkitpro/portlibs/ppc/lib' '-specs=/opt/devkitpro/wut/share/wut.specs' '-v' '-o' 'cmTC_abb51.elf' '-dumpdir' 'cmTC_abb51.elf.']
+        link line: [ /opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/collect2 -plugin /opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/liblto_plugin.so -plugin-opt=/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccxnkcgr.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lsysbase -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc --sysroot=/opt/devkitpro/devkitPPC/powerpc-eabi --eh-frame-hdr -V -dn -Bstatic -T /opt/devkitpro/wut/share/wut.ld --gc-sections --emit-relocs --no-eh-frame-hdr -z nocopyreloc -o cmTC_abb51.elf /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/ecrti.o /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/crtbegin.o -L/opt/devkitpro/wut/lib -L/opt/devkitpro/portlibs/wiiu/lib -L/opt/devkitpro/portlibs/ppc/lib -L/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0 -L/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/lib -L/opt/devkitpro/devkitPPC/powerpc-eabi/lib CMakeFiles/cmTC_abb51.dir/CMakeCCompilerABI.o -lwut -lm -lgcc --start-group -lsysbase -lc --end-group -lgcc /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/crtend.o /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/ecrtn.o]
+          arg [/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccxnkcgr.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lsysbase] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--sysroot=/opt/devkitpro/devkitPPC/powerpc-eabi] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-V] ==> ignore
+          arg [-dn] ==> ignore
+          arg [-Bstatic] ==> search static
+          arg [-T] ==> ignore
+          arg [/opt/devkitpro/wut/share/wut.ld] ==> ignore
+          arg [--gc-sections] ==> ignore
+          arg [--emit-relocs] ==> ignore
+          arg [--no-eh-frame-hdr] ==> ignore
+          arg [-znocopyreloc] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_abb51.elf] ==> ignore
+          arg [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/ecrti.o] ==> obj [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/ecrti.o]
+          arg [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/crtbegin.o] ==> obj [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/crtbegin.o]
+          arg [-L/opt/devkitpro/wut/lib] ==> dir [/opt/devkitpro/wut/lib]
+          arg [-L/opt/devkitpro/portlibs/wiiu/lib] ==> dir [/opt/devkitpro/portlibs/wiiu/lib]
+          arg [-L/opt/devkitpro/portlibs/ppc/lib] ==> dir [/opt/devkitpro/portlibs/ppc/lib]
+          arg [-L/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0] ==> dir [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0]
+          arg [-L/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/lib] ==> dir [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/lib]
+          arg [-L/opt/devkitpro/devkitPPC/powerpc-eabi/lib] ==> dir [/opt/devkitpro/devkitPPC/powerpc-eabi/lib]
+          arg [CMakeFiles/cmTC_abb51.dir/CMakeCCompilerABI.o] ==> ignore
+          arg [-lwut] ==> lib [wut]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--start-group] ==> ignore
+          arg [-lsysbase] ==> lib [sysbase]
+          arg [-lc] ==> lib [c]
+          arg [--end-group] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/crtend.o] ==> obj [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/crtend.o]
+          arg [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/ecrtn.o] ==> obj [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/ecrtn.o]
+        ignore line: [GNU ld (GNU Binutils) 2.46.0.20260210]
+        ignore line: [  Supported emulations:]
+        ignore line: [   elf32ppc]
+        ignore line: [   elf32ppclinux]
+        ignore line: [   elf32lppc]
+        ignore line: [   elf32lppclinux]
+        ignore line: [   elf64ppc]
+        ignore line: [   elf64lppc]
+        ignore line: [   elf32ppcsim]
+        ignore line: [   elf32lppcsim]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=750' '-meabi' '-mhard-float' '-ffunction-sections' '-fdata-sections' '-D' 'ESPRESSO' '-D' '__WIIU__' '-D' '__WUT__' '-g' '-O2' '-D' 'NDEBUG' '-L/opt/devkitpro/wut/lib' '-L/opt/devkitpro/portlibs/wiiu/lib' '-L/opt/devkitpro/portlibs/ppc/lib' '-specs=/opt/devkitpro/wut/share/wut.specs' '-v' '-o' 'cmTC_abb51.elf' '-dumpdir' 'cmTC_abb51.elf.']
+        ignore line: [/opt/devkitpro/devkitPPC/bin/powerpc-eabi-gcc -mcpu=750 -meabi -mhard-float -ffunction-sections -fdata-sections -DESPRESSO -D__WIIU__ -D__WUT__  -g -O2 -DNDEBUG -L/opt/devkitpro/wut/lib -L/opt/devkitpro/portlibs/wiiu/lib -L/opt/devkitpro/portlibs/ppc/lib -specs=/opt/devkitpro/wut/share/wut.specs -v CMakeFiles/cmTC_abb51.dir/CMakeCCompilerABI.o -o cmTC_abb51.elf  -lwut -lm]
+        ignore line: [gmake[1]: Leaving directory '/home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/CMakeScratch/TryCompile-f9yseY']
+        ignore line: []
+        ignore line: []
+        collapse library dir [/opt/devkitpro/wut/lib] ==> [/opt/devkitpro/wut/lib]
+        collapse library dir [/opt/devkitpro/portlibs/wiiu/lib] ==> [/opt/devkitpro/portlibs/wiiu/lib]
+        collapse library dir [/opt/devkitpro/portlibs/ppc/lib] ==> [/opt/devkitpro/portlibs/ppc/lib]
+        collapse library dir [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0] ==> [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0]
+        collapse library dir [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/lib] ==> [/opt/devkitpro/devkitPPC/powerpc-eabi/lib]
+        collapse library dir [/opt/devkitpro/devkitPPC/powerpc-eabi/lib] ==> [/opt/devkitpro/devkitPPC/powerpc-eabi/lib]
+        implicit libs: [wut;m;gcc;sysbase;c;gcc]
+        implicit objs: [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/ecrti.o;/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/crtbegin.o;/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/crtend.o;/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/ecrtn.o]
+        implicit dirs: [/opt/devkitpro/wut/lib;/opt/devkitpro/portlibs/wiiu/lib;/opt/devkitpro/portlibs/ppc/lib;/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0;/opt/devkitpro/devkitPPC/powerpc-eabi/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/CMakeScratch/TryCompile-zBVfmo"
+      binary: "/home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/CMakeScratch/TryCompile-zBVfmo"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "-mcpu=750 -meabi -mhard-float -ffunction-sections -fdata-sections -DESPRESSO -D__WIIU__ -D__WUT__"
+      CMAKE_CXX_FLAGS_DEBUG: "-g -Og -DDEBUG"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "-L/opt/devkitpro/wut/lib -L/opt/devkitpro/portlibs/wiiu/lib -L/opt/devkitpro/portlibs/ppc/lib -specs=/opt/devkitpro/wut/share/wut.specs"
+      CMAKE_MODULE_PATH: "/opt/devkitpro/cmake;/opt/devkitpro/cmake"
+      CMAKE_USER_MAKE_RULES_OVERRIDE: "/opt/devkitpro/cmake/dkp-rule-overrides.cmake"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/CMakeScratch/TryCompile-zBVfmo'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_640f9/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_640f9.dir/build.make CMakeFiles/cmTC_640f9.dir/build
+        gmake[1]: Entering directory '/home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/CMakeScratch/TryCompile-zBVfmo'
+        Building CXX object CMakeFiles/cmTC_640f9.dir/CMakeCXXCompilerABI.o
+        /opt/devkitpro/devkitPPC/bin/powerpc-eabi-g++  -isystem /opt/devkitpro/wut/include -mcpu=750 -meabi -mhard-float -ffunction-sections -fdata-sections -DESPRESSO -D__WIIU__ -D__WUT__  -g -O2 -DNDEBUG   -v -o CMakeFiles/cmTC_640f9.dir/CMakeCXXCompilerABI.o -c /usr/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/opt/devkitpro/devkitPPC/bin/powerpc-eabi-g++
+        Target: powerpc-eabi
+        Configured with: /home/davem/projects/devkitpro/tool-packages/devkitppc/gcc/src/gcc-16.1.0/configure --target=powerpc-eabi --build=x86_64-linux-gnu --host=x86_64-linux-gnu --prefix=/opt/devkitpro/devkitPPC --enable-languages=c,c++,objc,lto --enable-lto --with-cpu=750 --disable-nls --disable-shared --enable-threads=posix --disable-multilib --disable-win32-registry --disable-libstdcxx-pch --disable-libstdcxx-verbose --enable-libstdcxx-time=yes --enable-libstdcxx-filesystem-ts --disable-tm-clone-registry --disable-__cxa_atexit --disable-libssp --enable-cxx-flags='-ffunction-sections -fdata-sections' --with-newlib --with-native-system-header-dir=/include --with-sysroot=/opt/devkitpro/devkitPPC/powerpc-eabi --with-system-zlib --disable-tm-clone-registry --with-bugurl=https://devkitpro.org --with-pkgversion=devkitPPC --with-gmp=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-mpfr=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-mpc=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-isl=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-zstd=/opt/devkitpro/crosstools/x86_64-linux-gnu
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.1.0 (devkitPPC) 
+        COLLECT_GCC_OPTIONS='-isystem' '/opt/devkitpro/wut/include' '-mcpu=750' '-meabi' '-mhard-float' '-ffunction-sections' '-fdata-sections' '-D' 'ESPRESSO' '-D' '__WIIU__' '-D' '__WUT__' '-g' '-O2' '-D' 'NDEBUG' '-v' '-o' 'CMakeFiles/cmTC_640f9.dir/CMakeCXXCompilerABI.o' '-c' '-dumpdir' 'CMakeFiles/cmTC_640f9.dir/'
+         /opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/cc1plus -quiet -v -D_GNU_SOURCE -D ESPRESSO -D __WIIU__ -D __WUT__ -D NDEBUG -isystem /opt/devkitpro/wut/include /usr/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp -mcall-sysv -quiet -dumpdir CMakeFiles/cmTC_640f9.dir/ -dumpbase CMakeCXXCompilerABI.cpp -dumpbase-ext .cpp -mcpu=750 -meabi -mhard-float -g -O2 -version -ffunction-sections -fdata-sections -o /tmp/ccXQQ9M9.s
+        GNU C++20 (devkitPPC) version 16.1.0 (powerpc-eabi)
+        	compiled by GNU C version 12.2.0, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.26-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/opt/devkitpro/devkitPPC/powerpc-eabi/usr/local/include"
+        ignoring duplicate directory "/opt/devkitpro/devkitPPC/powerpc-eabi/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /opt/devkitpro/wut/include
+         /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/include/c++/16.1.0
+         /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/include/c++/16.1.0/powerpc-eabi
+         /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/include/c++/16.1.0/backward
+         /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include
+         /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include-fixed
+         /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/include
+        End of search list.
+        Compiler executable checksum: 353440427c9e96f1e3e24316e5c48785
+        COLLECT_GCC_OPTIONS='-isystem' '/opt/devkitpro/wut/include' '-mcpu=750' '-meabi' '-mhard-float' '-ffunction-sections' '-fdata-sections' '-D' 'ESPRESSO' '-D' '__WIIU__' '-D' '__WUT__' '-g' '-O2' '-D' 'NDEBUG' '-v' '-o' 'CMakeFiles/cmTC_640f9.dir/CMakeCXXCompilerABI.o' '-c' '-dumpdir' 'CMakeFiles/cmTC_640f9.dir/'
+         /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/bin/as -mppc -many -mbig -o CMakeFiles/cmTC_640f9.dir/CMakeCXXCompilerABI.o /tmp/ccXQQ9M9.s
+        COMPILER_PATH=/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/bin/
+        LIBRARY_PATH=/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/lib/:/opt/devkitpro/devkitPPC/powerpc-eabi/lib/
+        COLLECT_GCC_OPTIONS='-isystem' '/opt/devkitpro/wut/include' '-mcpu=750' '-meabi' '-mhard-float' '-ffunction-sections' '-fdata-sections' '-D' 'ESPRESSO' '-D' '__WIIU__' '-D' '__WUT__' '-g' '-O2' '-D' 'NDEBUG' '-v' '-o' 'CMakeFiles/cmTC_640f9.dir/CMakeCXXCompilerABI.o' '-c' '-dumpdir' 'CMakeFiles/cmTC_640f9.dir/CMakeCXXCompilerABI.'
+        Linking CXX executable cmTC_640f9.elf
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_640f9.dir/link.txt --verbose=1
+        Using built-in specs.
+        Reading specs from /opt/devkitpro/wut/share/wut.specs
+        rename spec link to old_link
+        COLLECT_GCC=/opt/devkitpro/devkitPPC/bin/powerpc-eabi-g++
+        COLLECT_LTO_WRAPPER=/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/lto-wrapper
+        Target: powerpc-eabi
+        Configured with: /home/davem/projects/devkitpro/tool-packages/devkitppc/gcc/src/gcc-16.1.0/configure --target=powerpc-eabi --build=x86_64-linux-gnu --host=x86_64-linux-gnu --prefix=/opt/devkitpro/devkitPPC --enable-languages=c,c++,objc,lto --enable-lto --with-cpu=750 --disable-nls --disable-shared --enable-threads=posix --disable-multilib --disable-win32-registry --disable-libstdcxx-pch --disable-libstdcxx-verbose --enable-libstdcxx-time=yes --enable-libstdcxx-filesystem-ts --disable-tm-clone-registry --disable-__cxa_atexit --disable-libssp --enable-cxx-flags='-ffunction-sections -fdata-sections' --with-newlib --with-native-system-header-dir=/include --with-sysroot=/opt/devkitpro/devkitPPC/powerpc-eabi --with-system-zlib --disable-tm-clone-registry --with-bugurl=https://devkitpro.org --with-pkgversion=devkitPPC --with-gmp=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-mpfr=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-mpc=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-isl=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-zstd=/opt/devkitpro/crosstools/x86_64-linux-gnu
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.1.0 (devkitPPC) 
+        COMPILER_PATH=/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/bin/
+        LIBRARY_PATH=/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/lib/:/opt/devkitpro/devkitPPC/powerpc-eabi/lib/
+        COLLECT_GCC_OPTIONS='-mcpu=750' '-meabi' '-mhard-float' '-ffunction-sections' '-fdata-sections' '-D' 'ESPRESSO' '-D' '__WIIU__' '-D' '__WUT__' '-g' '-O2' '-D' 'NDEBUG' '-L/opt/devkitpro/wut/lib' '-L/opt/devkitpro/portlibs/wiiu/lib' '-L/opt/devkitpro/portlibs/ppc/lib' '-specs=/opt/devkitpro/wut/share/wut.specs' '-v' '-o' 'cmTC_640f9.elf' '-dumpdir' 'cmTC_640f9.elf.'
+         /opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/collect2 -plugin /opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/liblto_plugin.so -plugin-opt=/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cckDCKPy.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lsysbase -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc --sysroot=/opt/devkitpro/devkitPPC/powerpc-eabi --eh-frame-hdr -V -dn -Bstatic -T /opt/devkitpro/wut/share/wut.ld --gc-sections --emit-relocs --no-eh-frame-hdr -z nocopyreloc -o cmTC_640f9.elf /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/ecrti.o /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/crtbegin.o -L/opt/devkitpro/wut/lib -L/opt/devkitpro/portlibs/wiiu/lib -L/opt/devkitpro/portlibs/ppc/lib -L/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0 -L/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/lib -L/opt/devkitpro/devkitPPC/powerpc-eabi/lib CMakeFiles/cmTC_640f9.dir/CMakeCXXCompilerABI.o -lwut -lstdc++ -lm -lgcc --start-group -lsysbase -lc --end-group -lgcc /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/crtend.o /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/ecrtn.o
+        GNU ld (GNU Binutils) 2.46.0.20260210
+          Supported emulations:
+           elf32ppc
+           elf32ppclinux
+           elf32lppc
+           elf32lppclinux
+           elf64ppc
+           elf64lppc
+           elf32ppcsim
+           elf32lppcsim
+        COLLECT_GCC_OPTIONS='-mcpu=750' '-meabi' '-mhard-float' '-ffunction-sections' '-fdata-sections' '-D' 'ESPRESSO' '-D' '__WIIU__' '-D' '__WUT__' '-g' '-O2' '-D' 'NDEBUG' '-L/opt/devkitpro/wut/lib' '-L/opt/devkitpro/portlibs/wiiu/lib' '-L/opt/devkitpro/portlibs/ppc/lib' '-specs=/opt/devkitpro/wut/share/wut.specs' '-v' '-o' 'cmTC_640f9.elf' '-dumpdir' 'cmTC_640f9.elf.'
+        /opt/devkitpro/devkitPPC/bin/powerpc-eabi-g++ -mcpu=750 -meabi -mhard-float -ffunction-sections -fdata-sections -DESPRESSO -D__WIIU__ -D__WUT__  -g -O2 -DNDEBUG -L/opt/devkitpro/wut/lib -L/opt/devkitpro/portlibs/wiiu/lib -L/opt/devkitpro/portlibs/ppc/lib -specs=/opt/devkitpro/wut/share/wut.specs -v CMakeFiles/cmTC_640f9.dir/CMakeCXXCompilerABI.o -o cmTC_640f9.elf  -lwut -lm
+        gmake[1]: Leaving directory '/home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/CMakeScratch/TryCompile-zBVfmo'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "/usr/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/opt/devkitpro/wut/include]
+          add: [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/include/c++/16.1.0]
+          add: [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/include/c++/16.1.0/powerpc-eabi]
+          add: [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/include/c++/16.1.0/backward]
+          add: [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include]
+          add: [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include-fixed]
+          add: [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/include]
+        end of search list found
+        collapse include dir [/opt/devkitpro/wut/include] ==> [/opt/devkitpro/wut/include]
+        collapse include dir [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/include/c++/16.1.0] ==> [/opt/devkitpro/devkitPPC/powerpc-eabi/include/c++/16.1.0]
+        collapse include dir [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/include/c++/16.1.0/powerpc-eabi] ==> [/opt/devkitpro/devkitPPC/powerpc-eabi/include/c++/16.1.0/powerpc-eabi]
+        collapse include dir [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/include/c++/16.1.0/backward] ==> [/opt/devkitpro/devkitPPC/powerpc-eabi/include/c++/16.1.0/backward]
+        collapse include dir [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include] ==> [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include]
+        collapse include dir [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include-fixed] ==> [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include-fixed]
+        collapse include dir [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/include] ==> [/opt/devkitpro/devkitPPC/powerpc-eabi/include]
+        implicit include dirs: [/opt/devkitpro/wut/include;/opt/devkitpro/devkitPPC/powerpc-eabi/include/c++/16.1.0;/opt/devkitpro/devkitPPC/powerpc-eabi/include/c++/16.1.0/powerpc-eabi;/opt/devkitpro/devkitPPC/powerpc-eabi/include/c++/16.1.0/backward;/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include;/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include-fixed;/opt/devkitpro/devkitPPC/powerpc-eabi/include]
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeParseImplicitLinkInfo.cmake:332 (find_library)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:251 (cmake_parse_implicit_link_info2)"
+      - "/usr/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "library"
+    variable: "CMAKE_CXX_IMPLICIT_LINK_LIBRARY_stdc++"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "libstdc++.a"
+    candidate_directories:
+      - "/opt/devkitpro/wut/lib/"
+      - "/opt/devkitpro/portlibs/wiiu/lib/"
+      - "/opt/devkitpro/portlibs/ppc/lib/"
+      - "/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/"
+      - "/opt/devkitpro/devkitPPC/powerpc-eabi/lib/"
+    searched_directories:
+      - "/opt/devkitpro/wut/lib/"
+      - "/opt/devkitpro/wut/lib/"
+      - "/opt/devkitpro/portlibs/wiiu/lib/"
+      - "/opt/devkitpro/portlibs/wiiu/lib/"
+      - "/opt/devkitpro/portlibs/ppc/lib/"
+      - "/opt/devkitpro/portlibs/ppc/lib/"
+      - "/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/"
+      - "/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/"
+    found: "/opt/devkitpro/devkitPPC/powerpc-eabi/lib/libstdc++.a"
+    search_context:
+      ENV{PATH}:
+        - "/home/fuckingfuck81/.local/bin"
+        - "/home/fuckingfuck81/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/fuckingfuck81/.winemonogame"
+        - "/bin"
+      CMAKE_INSTALL_PREFIX: "/opt/devkitpro/portlibs/wiiu"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/opt/devkitpro/portlibs/wiiu"
+        - "/opt/devkitpro/portlibs/ppc"
+        - "/opt/devkitpro/wut"
+        - "/opt/devkitpro/devkitPPC"
+        - "/opt/devkitpro/devkitPPC/powerpc-eabi"
+        - "/opt/devkitpro/tools"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "/usr/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/CMakeScratch/TryCompile-zBVfmo']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_640f9/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_640f9.dir/build.make CMakeFiles/cmTC_640f9.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/CMakeScratch/TryCompile-zBVfmo']
+        ignore line: [Building CXX object CMakeFiles/cmTC_640f9.dir/CMakeCXXCompilerABI.o]
+        ignore line: [/opt/devkitpro/devkitPPC/bin/powerpc-eabi-g++  -isystem /opt/devkitpro/wut/include -mcpu=750 -meabi -mhard-float -ffunction-sections -fdata-sections -DESPRESSO -D__WIIU__ -D__WUT__  -g -O2 -DNDEBUG   -v -o CMakeFiles/cmTC_640f9.dir/CMakeCXXCompilerABI.o -c /usr/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/opt/devkitpro/devkitPPC/bin/powerpc-eabi-g++]
+        ignore line: [Target: powerpc-eabi]
+        ignore line: [Configured with: /home/davem/projects/devkitpro/tool-packages/devkitppc/gcc/src/gcc-16.1.0/configure --target=powerpc-eabi --build=x86_64-linux-gnu --host=x86_64-linux-gnu --prefix=/opt/devkitpro/devkitPPC --enable-languages=c c++ objc lto --enable-lto --with-cpu=750 --disable-nls --disable-shared --enable-threads=posix --disable-multilib --disable-win32-registry --disable-libstdcxx-pch --disable-libstdcxx-verbose --enable-libstdcxx-time=yes --enable-libstdcxx-filesystem-ts --disable-tm-clone-registry --disable-__cxa_atexit --disable-libssp --enable-cxx-flags='-ffunction-sections -fdata-sections' --with-newlib --with-native-system-header-dir=/include --with-sysroot=/opt/devkitpro/devkitPPC/powerpc-eabi --with-system-zlib --disable-tm-clone-registry --with-bugurl=https://devkitpro.org --with-pkgversion=devkitPPC --with-gmp=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-mpfr=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-mpc=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-isl=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-zstd=/opt/devkitpro/crosstools/x86_64-linux-gnu]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.1.0 (devkitPPC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-isystem' '/opt/devkitpro/wut/include' '-mcpu=750' '-meabi' '-mhard-float' '-ffunction-sections' '-fdata-sections' '-D' 'ESPRESSO' '-D' '__WIIU__' '-D' '__WUT__' '-g' '-O2' '-D' 'NDEBUG' '-v' '-o' 'CMakeFiles/cmTC_640f9.dir/CMakeCXXCompilerABI.o' '-c' '-dumpdir' 'CMakeFiles/cmTC_640f9.dir/']
+        ignore line: [ /opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/cc1plus -quiet -v -D_GNU_SOURCE -D ESPRESSO -D __WIIU__ -D __WUT__ -D NDEBUG -isystem /opt/devkitpro/wut/include /usr/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp -mcall-sysv -quiet -dumpdir CMakeFiles/cmTC_640f9.dir/ -dumpbase CMakeCXXCompilerABI.cpp -dumpbase-ext .cpp -mcpu=750 -meabi -mhard-float -g -O2 -version -ffunction-sections -fdata-sections -o /tmp/ccXQQ9M9.s]
+        ignore line: [GNU C++20 (devkitPPC) version 16.1.0 (powerpc-eabi)]
+        ignore line: [	compiled by GNU C version 12.2.0  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.26-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/opt/devkitpro/devkitPPC/powerpc-eabi/usr/local/include"]
+        ignore line: [ignoring duplicate directory "/opt/devkitpro/devkitPPC/powerpc-eabi/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /opt/devkitpro/wut/include]
+        ignore line: [ /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/include/c++/16.1.0]
+        ignore line: [ /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/include/c++/16.1.0/powerpc-eabi]
+        ignore line: [ /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/include/c++/16.1.0/backward]
+        ignore line: [ /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include]
+        ignore line: [ /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/include-fixed]
+        ignore line: [ /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 353440427c9e96f1e3e24316e5c48785]
+        ignore line: [COLLECT_GCC_OPTIONS='-isystem' '/opt/devkitpro/wut/include' '-mcpu=750' '-meabi' '-mhard-float' '-ffunction-sections' '-fdata-sections' '-D' 'ESPRESSO' '-D' '__WIIU__' '-D' '__WUT__' '-g' '-O2' '-D' 'NDEBUG' '-v' '-o' 'CMakeFiles/cmTC_640f9.dir/CMakeCXXCompilerABI.o' '-c' '-dumpdir' 'CMakeFiles/cmTC_640f9.dir/']
+        ignore line: [ /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/bin/as -mppc -many -mbig -o CMakeFiles/cmTC_640f9.dir/CMakeCXXCompilerABI.o /tmp/ccXQQ9M9.s]
+        ignore line: [COMPILER_PATH=/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/bin/]
+        ignore line: [LIBRARY_PATH=/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/lib/:/opt/devkitpro/devkitPPC/powerpc-eabi/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-isystem' '/opt/devkitpro/wut/include' '-mcpu=750' '-meabi' '-mhard-float' '-ffunction-sections' '-fdata-sections' '-D' 'ESPRESSO' '-D' '__WIIU__' '-D' '__WUT__' '-g' '-O2' '-D' 'NDEBUG' '-v' '-o' 'CMakeFiles/cmTC_640f9.dir/CMakeCXXCompilerABI.o' '-c' '-dumpdir' 'CMakeFiles/cmTC_640f9.dir/CMakeCXXCompilerABI.']
+        ignore line: [Linking CXX executable cmTC_640f9.elf]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_640f9.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [Reading specs from /opt/devkitpro/wut/share/wut.specs]
+        ignore line: [rename spec link to old_link]
+        ignore line: [COLLECT_GCC=/opt/devkitpro/devkitPPC/bin/powerpc-eabi-g++]
+        ignore line: [COLLECT_LTO_WRAPPER=/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/lto-wrapper]
+        ignore line: [Target: powerpc-eabi]
+        ignore line: [Configured with: /home/davem/projects/devkitpro/tool-packages/devkitppc/gcc/src/gcc-16.1.0/configure --target=powerpc-eabi --build=x86_64-linux-gnu --host=x86_64-linux-gnu --prefix=/opt/devkitpro/devkitPPC --enable-languages=c c++ objc lto --enable-lto --with-cpu=750 --disable-nls --disable-shared --enable-threads=posix --disable-multilib --disable-win32-registry --disable-libstdcxx-pch --disable-libstdcxx-verbose --enable-libstdcxx-time=yes --enable-libstdcxx-filesystem-ts --disable-tm-clone-registry --disable-__cxa_atexit --disable-libssp --enable-cxx-flags='-ffunction-sections -fdata-sections' --with-newlib --with-native-system-header-dir=/include --with-sysroot=/opt/devkitpro/devkitPPC/powerpc-eabi --with-system-zlib --disable-tm-clone-registry --with-bugurl=https://devkitpro.org --with-pkgversion=devkitPPC --with-gmp=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-mpfr=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-mpc=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-isl=/opt/devkitpro/crosstools/x86_64-linux-gnu --with-zstd=/opt/devkitpro/crosstools/x86_64-linux-gnu]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.1.0 (devkitPPC) ]
+        ignore line: [COMPILER_PATH=/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/bin/]
+        ignore line: [LIBRARY_PATH=/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/:/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/lib/:/opt/devkitpro/devkitPPC/powerpc-eabi/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=750' '-meabi' '-mhard-float' '-ffunction-sections' '-fdata-sections' '-D' 'ESPRESSO' '-D' '__WIIU__' '-D' '__WUT__' '-g' '-O2' '-D' 'NDEBUG' '-L/opt/devkitpro/wut/lib' '-L/opt/devkitpro/portlibs/wiiu/lib' '-L/opt/devkitpro/portlibs/ppc/lib' '-specs=/opt/devkitpro/wut/share/wut.specs' '-v' '-o' 'cmTC_640f9.elf' '-dumpdir' 'cmTC_640f9.elf.']
+        link line: [ /opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/collect2 -plugin /opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/liblto_plugin.so -plugin-opt=/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cckDCKPy.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lsysbase -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc --sysroot=/opt/devkitpro/devkitPPC/powerpc-eabi --eh-frame-hdr -V -dn -Bstatic -T /opt/devkitpro/wut/share/wut.ld --gc-sections --emit-relocs --no-eh-frame-hdr -z nocopyreloc -o cmTC_640f9.elf /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/ecrti.o /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/crtbegin.o -L/opt/devkitpro/wut/lib -L/opt/devkitpro/portlibs/wiiu/lib -L/opt/devkitpro/portlibs/ppc/lib -L/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0 -L/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/lib -L/opt/devkitpro/devkitPPC/powerpc-eabi/lib CMakeFiles/cmTC_640f9.dir/CMakeCXXCompilerABI.o -lwut -lstdc++ -lm -lgcc --start-group -lsysbase -lc --end-group -lgcc /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/crtend.o /opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/ecrtn.o]
+          arg [/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/opt/devkitpro/devkitPPC/libexec/gcc/powerpc-eabi/16.1.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cckDCKPy.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lsysbase] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--sysroot=/opt/devkitpro/devkitPPC/powerpc-eabi] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-V] ==> ignore
+          arg [-dn] ==> ignore
+          arg [-Bstatic] ==> search static
+          arg [-T] ==> ignore
+          arg [/opt/devkitpro/wut/share/wut.ld] ==> ignore
+          arg [--gc-sections] ==> ignore
+          arg [--emit-relocs] ==> ignore
+          arg [--no-eh-frame-hdr] ==> ignore
+          arg [-znocopyreloc] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_640f9.elf] ==> ignore
+          arg [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/ecrti.o] ==> obj [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/ecrti.o]
+          arg [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/crtbegin.o] ==> obj [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/crtbegin.o]
+          arg [-L/opt/devkitpro/wut/lib] ==> dir [/opt/devkitpro/wut/lib]
+          arg [-L/opt/devkitpro/portlibs/wiiu/lib] ==> dir [/opt/devkitpro/portlibs/wiiu/lib]
+          arg [-L/opt/devkitpro/portlibs/ppc/lib] ==> dir [/opt/devkitpro/portlibs/ppc/lib]
+          arg [-L/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0] ==> dir [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0]
+          arg [-L/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/lib] ==> dir [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/lib]
+          arg [-L/opt/devkitpro/devkitPPC/powerpc-eabi/lib] ==> dir [/opt/devkitpro/devkitPPC/powerpc-eabi/lib]
+          arg [CMakeFiles/cmTC_640f9.dir/CMakeCXXCompilerABI.o] ==> ignore
+          arg [-lwut] ==> lib [wut]
+          arg [-lstdc++] ==> lib [SEARCH_STATIC:stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--start-group] ==> ignore
+          arg [-lsysbase] ==> lib [sysbase]
+          arg [-lc] ==> lib [c]
+          arg [--end-group] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/crtend.o] ==> obj [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/crtend.o]
+          arg [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/ecrtn.o] ==> obj [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/ecrtn.o]
+        ignore line: [GNU ld (GNU Binutils) 2.46.0.20260210]
+        ignore line: [  Supported emulations:]
+        ignore line: [   elf32ppc]
+        ignore line: [   elf32ppclinux]
+        ignore line: [   elf32lppc]
+        ignore line: [   elf32lppclinux]
+        ignore line: [   elf64ppc]
+        ignore line: [   elf64lppc]
+        ignore line: [   elf32ppcsim]
+        ignore line: [   elf32lppcsim]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=750' '-meabi' '-mhard-float' '-ffunction-sections' '-fdata-sections' '-D' 'ESPRESSO' '-D' '__WIIU__' '-D' '__WUT__' '-g' '-O2' '-D' 'NDEBUG' '-L/opt/devkitpro/wut/lib' '-L/opt/devkitpro/portlibs/wiiu/lib' '-L/opt/devkitpro/portlibs/ppc/lib' '-specs=/opt/devkitpro/wut/share/wut.specs' '-v' '-o' 'cmTC_640f9.elf' '-dumpdir' 'cmTC_640f9.elf.']
+        ignore line: [/opt/devkitpro/devkitPPC/bin/powerpc-eabi-g++ -mcpu=750 -meabi -mhard-float -ffunction-sections -fdata-sections -DESPRESSO -D__WIIU__ -D__WUT__  -g -O2 -DNDEBUG -L/opt/devkitpro/wut/lib -L/opt/devkitpro/portlibs/wiiu/lib -L/opt/devkitpro/portlibs/ppc/lib -specs=/opt/devkitpro/wut/share/wut.specs -v CMakeFiles/cmTC_640f9.dir/CMakeCXXCompilerABI.o -o cmTC_640f9.elf  -lwut -lm]
+        ignore line: [gmake[1]: Leaving directory '/home/fuckingfuck81/pong-sdl1.2/SDL2/wiiu/build/CMakeFiles/CMakeScratch/TryCompile-zBVfmo']
+        ignore line: []
+        ignore line: []
+        search lib [SEARCH_STATIC:stdc++] ==> [/opt/devkitpro/devkitPPC/powerpc-eabi/lib/libstdc++.a]
+        collapse library dir [/opt/devkitpro/wut/lib] ==> [/opt/devkitpro/wut/lib]
+        collapse library dir [/opt/devkitpro/portlibs/wiiu/lib] ==> [/opt/devkitpro/portlibs/wiiu/lib]
+        collapse library dir [/opt/devkitpro/portlibs/ppc/lib] ==> [/opt/devkitpro/portlibs/ppc/lib]
+        collapse library dir [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0] ==> [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0]
+        collapse library dir [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/../../../../powerpc-eabi/lib] ==> [/opt/devkitpro/devkitPPC/powerpc-eabi/lib]
+        collapse library dir [/opt/devkitpro/devkitPPC/powerpc-eabi/lib] ==> [/opt/devkitpro/devkitPPC/powerpc-eabi/lib]
+        implicit libs: [wut;/opt/devkitpro/devkitPPC/powerpc-eabi/lib/libstdc++.a;m;gcc;sysbase;c;gcc]
+        implicit objs: [/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/ecrti.o;/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/crtbegin.o;/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/crtend.o;/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0/ecrtn.o]
+        implicit dirs: [/opt/devkitpro/wut/lib;/opt/devkitpro/portlibs/wiiu/lib;/opt/devkitpro/portlibs/ppc/lib;/opt/devkitpro/devkitPPC/lib/gcc/powerpc-eabi/16.1.0;/opt/devkitpro/devkitPPC/powerpc-eabi/lib]
+        implicit fwks: []
+      
+      
+...

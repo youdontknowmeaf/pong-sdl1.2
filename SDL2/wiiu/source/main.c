@@ -85,14 +85,13 @@ int main(int argc, char *argv[]) {
 			if(Event.type == SDL_QUIT) {
 				Quit = 1;
 			}
-		if(Event.type == SDL_CONTROLLERBUTTONDOWN) { // WiiU Gamepad
-			if(Event.cbutton.button == SDL_CONTROLLER_BUTTON_DPAD_UP ||
-			Event.cbutton.button == SDL_CONTROLLER_BUTTON_DPAD_RIGHT) PaddleLY -= 20;
-			if(Event.cbutton.button == SDL_CONTROLLER_BUTTON_DPAD_DOWN ||
-			Event.cbutton.button == SDL_CONTROLLER_BUTTON_DPAD_LEFT) PaddleLY += 20;
+		if (SDL_GameControllerGetButton(GamePad, SDL_CONTROLLER_BUTTON_DPAD_UP) ||
+     		   SDL_GameControllerGetButton(GamePad, SDL_CONTROLLER_BUTTON_DPAD_RIGHT)) {
+    		    PaddleLY -= 20; }
+		if (SDL_GameControllerGetButton(GamePad, SDL_CONTROLLER_BUTTON_DPAD_DOWN) ||
+        	   SDL_GameControllerGetButton(GamePad, SDL_CONTROLLER_BUTTON_DPAD_LEFT)) {
+			PaddleLY += 20; }
 		}	
-		}
-		
 		/*Drawing*/
 		SDL_SetRenderDrawColor(Renderer, 0, 0, 0, 255);
 		SDL_RenderClear(Renderer);
